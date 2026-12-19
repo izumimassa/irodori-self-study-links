@@ -16,7 +16,7 @@
   var q = new URLSearchParams(location.search);
   var id = q.get("v") || "";
   if (/^[\w-]{6,}$/.test(id)) {
-    var params = new URLSearchParams({ rel: "0", autoplay: "1" });
+    var params = new URLSearchParams({ rel: "0" });
     var start = q.get("start"), end = q.get("end");
     if (start && /^\d+$/.test(start)) params.set("start", start);
     if (end && /^\d+$/.test(end)) params.set("end", end);
