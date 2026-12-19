@@ -563,13 +563,6 @@
               "kind": "video",
               "labelJa": "かいわを ききましょう p.5",
               "labelEn": "Listen to the conversation p.5",
-              "url": "https://www.youtube.com/watch?v=8dC5aIpOsXM",
-              "lang": "ja"
-            },
-            {
-              "kind": "video",
-              "labelJa": "かいわを ききましょう p.5",
-              "labelEn": "Listen to the conversation p.5",
               "url": "https://www.youtube.com/watch?v=gG6BecxAvd4",
               "lang": "ja"
             },
@@ -1227,13 +1220,6 @@
           "candoEn": "Can look at a whiteboard at work and mostly understand other people’s schedules.",
           "items": [
             {
-              "kind": "video",
-              "labelJa": "かいわを ききましょう p.8",
-              "labelEn": "Listen to the conversation p.8",
-              "url": "https://www.youtube.com/watch?v=AlBUfG7yzpc",
-              "lang": "ja"
-            },
-            {
               "kind": "form",
               "labelJa": "やってみよう p.7",
               "labelEn": "Try the questions p.7",
@@ -1710,13 +1696,6 @@
           "items": [
             {
               "kind": "video",
-              "labelJa": "かいわを ききましょう p.4",
-              "labelEn": "Listen to the conversation p.4",
-              "url": "https://www.youtube.com/watch?v=pQljcu8b8UI",
-              "lang": "ja"
-            },
-            {
-              "kind": "video",
               "labelJa": "かいわを ききましょう p.5",
               "labelEn": "Listen to the conversation p.5",
               "url": "https://www.youtube.com/watch?v=vzJrNUHivIg",
@@ -2019,13 +1998,6 @@
           "candoEn": "Can look at the floor guide for a store and find where to go for the item you want.",
           "items": [
             {
-              "kind": "video",
-              "labelJa": "かいわを ききましょう p.4",
-              "labelEn": "Listen to the conversation p.4",
-              "url": "https://www.youtube.com/watch?v=rcdBfrsUfs8",
-              "lang": "ja"
-            },
-            {
               "kind": "form",
               "labelJa": "やってみよう pp.4-5",
               "labelEn": "Try the questions pp.4-5",
@@ -2145,13 +2117,6 @@
               "labelJa": "かいわを ききましょう p.1",
               "labelEn": "Listen to the conversation p.1",
               "url": "https://www.youtube.com/watch?v=h2Ou3IUGo9M",
-              "lang": "ja"
-            },
-            {
-              "kind": "video",
-              "labelJa": "かいわを ききましょう p.2",
-              "labelEn": "Listen to the conversation p.2",
-              "url": "https://www.youtube.com/watch?v=tFBlYJsHtWI",
               "lang": "ja"
             },
             {
@@ -2285,13 +2250,6 @@
           "candoJa": "休みの日にしたことを質問されたとき、簡単に答えることができる",
           "candoEn": "Can give a simple answer when asked what you did on your day off.",
           "items": [
-            {
-              "kind": "video",
-              "labelJa": "かいわを ききましょう p.1",
-              "labelEn": "Listen to the conversation p.1",
-              "url": "https://www.youtube.com/watch?v=Li9mRxpN9bA",
-              "lang": "ja"
-            },
             {
               "kind": "video",
               "labelJa": "かいわを ききましょう p.1",
@@ -2430,13 +2388,6 @@
           "candoJa": "休みの日にしたことについて、SNSなどに簡単に書き込むことができる",
           "candoEn": "Can write a simple post for social media, etc., about what you did on your day off.",
           "items": [
-            {
-              "kind": "video",
-              "labelJa": "かいわを ききましょう p.10",
-              "labelEn": "Listen to the conversation p.10",
-              "url": "https://www.youtube.com/watch?v=G6G6EPxu_pY",
-              "lang": "ja"
-            },
             {
               "kind": "form",
               "labelJa": "やってみよう p.8",
