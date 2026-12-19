@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Irodori Self Study (Unofficial) - Video</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #000; height: 100%; }
+  .wrap { position: relative; width: 100%; padding-top: 56.25%; }
+  iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+</style>
+</head>
+<body>
+<div class="wrap" id="wrap"></div>
+<script>
+  var q = new URLSearchParams(location.search);
+  var id = q.get("v") || "";
+  if (/^[\w-]{6,}$/.test(id)) {
+    var params = new URLSearchParams({ rel: "0", autoplay: "1" });
+    var start = q.get("start"), end = q.get("end");
+    if (start && /^\d+$/.test(start)) params.set("start", start);
+    if (end && /^\d+$/.test(end)) params.set("end", end);
+    var f = document.createElement("iframe");
+    f.src = "https://www.youtube-nocookie.com/embed/" + id + "?" + params;
+    f.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture";
+    f.allowFullscreen = true;
+    f.title = "YouTube video player";
+    document.getElementById("wrap").appendChild(f);
+  }
+</script>
+</body>
+</html>
