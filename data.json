@@ -31,6 +31,20 @@
           "items": [
             {
               "kind": "video",
+              "labelJa": "ききましょう p.1",
+              "labelEn": "Listen p.1",
+              "url": "https://www.youtube.com/watch?v=JnaDPAeIGFo",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.2",
+              "labelEn": "Listen to the conversation p.2",
+              "url": "https://www.youtube.com/watch?v=mu27cBB1Kbg",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
               "labelJa": "p.3",
               "labelEn": "p.3",
               "url": "https://youtu.be/gB6x5J6wL80",
@@ -38,7 +52,7 @@
             },
             {
               "kind": "form",
-              "labelJa": "やってみようp.2",
+              "labelJa": "やってみよう p.2",
               "labelEn": "Try the questions p.2",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSc9Qzts6h0LLo03D7fZM-GAwZwGWO6OlkbT6JZJ8ORI2eFTXg/viewform?usp=header",
               "lang": "ja"
@@ -53,6 +67,13 @@
           "items": [
             {
               "kind": "video",
+              "labelJa": "かいわを ききましょう p.4",
+              "labelEn": "Listen to the conversation p.4",
+              "url": "https://www.youtube.com/watch?v=ES_jIK7LFaQ",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
               "labelJa": "p.5",
               "labelEn": "p.5",
               "url": "https://youtu.be/8YGe6x6RAh8",
@@ -60,14 +81,14 @@
             },
             {
               "kind": "form",
-              "labelJa": "やってみようp.4",
+              "labelJa": "やってみよう p.4",
               "labelEn": "Try the questions p.4",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSckDz_TXiai4VKG4ObguNItW7yImeVp4jwZ-8iEeQg_w_LlSQ/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
             },
             {
               "kind": "form",
-              "labelJa": "やってみようp.4（ローマ字）",
+              "labelJa": "やってみよう p.4（ローマ字）",
               "labelEn": "Try the questions p.4 (romaji)",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLScbBPs2qFQF3eujZBivj9cGcD34Yci9o8B848bLy3j5yD7xIQ/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "romaji"
@@ -82,6 +103,13 @@
           "items": [
             {
               "kind": "video",
+              "labelJa": "かいわを ききましょう p.6",
+              "labelEn": "Listen to the conversation p.6",
+              "url": "https://www.youtube.com/watch?v=oS7-RsSpBgw",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
               "labelJa": "p.8",
               "labelEn": "p.8",
               "url": "https://youtu.be/hqEYesc_gQc",
@@ -89,14 +117,14 @@
             },
             {
               "kind": "form",
-              "labelJa": "やってみようp.6-7",
+              "labelJa": "やってみよう p.6-7",
               "labelEn": "Try the questions p.6-7",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSc4fvKeTxNls8oJbQDc2lrpdBS_feuyA2R0ChlpC6H04zfngw/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
             },
             {
               "kind": "form",
-              "labelJa": "やってみようp.6-7（ローマ字）",
+              "labelJa": "やってみよう p.6-7（ローマ字）",
               "labelEn": "Try the questions p.6-7 (romaji)",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSc7pIBmIXCIngb-QGbjMAG2GQZ9JrJ9jw7qa9DJOFS-qgwBug/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "romaji"
@@ -111,7 +139,7 @@
           "items": [
             {
               "kind": "form",
-              "labelJa": "やってみようp.16",
+              "labelJa": "やってみよう p.16",
               "labelEn": "Try the questions p.16",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSePB6f46ySBVB0zM7iBCowp4qh6ozTTD_RtkiOHEh2VN_mS1A/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
@@ -137,8 +165,15 @@
           "candoEn": "Can ask someone to say something again if you don't really understand.",
           "items": [
             {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.1",
+              "labelEn": "Listen to the conversation p.1",
+              "url": "https://www.youtube.com/watch?v=xCCan0cCBQ0",
+              "lang": "ja"
+            },
+            {
               "kind": "form",
-              "labelJa": "やってみようp.1",
+              "labelJa": "やってみよう p.1",
               "labelEn": "Try the questions p.1",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSdm_v7hY6VAjL4XYk0538OdYo7QX2fGMjMlmZvRNTkPvpb5DQ/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
@@ -152,15 +187,22 @@
           "candoEn": "Can answer when someone asks if you speak Japanese and ask if someone speaks other languages.",
           "items": [
             {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.4",
+              "labelEn": "Listen to the conversation p.4",
+              "url": "https://www.youtube.com/watch?v=lrZ7oYFEDyY",
+              "lang": "ja"
+            },
+            {
               "kind": "form",
-              "labelJa": "やってみようp.4-5",
+              "labelJa": "やってみよう p.4-5",
               "labelEn": "Try the questions p.4-5",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLScKAUirKPYwRaJMjCPStNtEfNRVnjZVpjniqb-DDbhXvhKtWA/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
             },
             {
               "kind": "form",
-              "labelJa": "やってみようp.4-5（ローマ字）",
+              "labelJa": "やってみよう p.4-5（ローマ字）",
               "labelEn": "Try the questions p.4-5 (romaji)",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSfRE_6ayG8VKP5TgnTY_MCv0MMlt6IEYcP9WhjovI1hJbhV5Q/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "romaji"
@@ -181,15 +223,22 @@
               "lang": "ja"
             },
             {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.9",
+              "labelEn": "Listen to the conversation p.9",
+              "url": "https://www.youtube.com/watch?v=9gw-ELmcX34",
+              "lang": "ja"
+            },
+            {
               "kind": "form",
-              "labelJa": "やってみようp.9",
+              "labelJa": "やってみよう p.9",
               "labelEn": "Try the questions p.9",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSeWhdi_0JOT1-K6HqVeCG1K12U26pwMqgbvEVfUofE7cZ0Vhg/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
             },
             {
               "kind": "form",
-              "labelJa": "やってみようp.9（ローマ字）",
+              "labelJa": "やってみよう p.9（ローマ字）",
               "labelEn": "Try the questions p.9 (romaji)",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLScvCHxyXsJ5lgA9VcTJU-zBSO1oRwWMwSfEiWjvc70PP8o50Q/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "romaji"
@@ -216,6 +265,20 @@
           "items": [
             {
               "kind": "video",
+              "labelJa": "かいわを ききましょう p.1",
+              "labelEn": "Listen to the conversation p.1",
+              "url": "https://www.youtube.com/watch?v=lujFFdP740E",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.2",
+              "labelEn": "Listen to the conversation p.2",
+              "url": "https://www.youtube.com/watch?v=pL9SCl0uwWw",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
               "labelJa": "会話動画",
               "labelEn": "Conversation video",
               "url": "https://www.youtube.com/watch?v=H6u1mI88g7Q",
@@ -223,14 +286,14 @@
             },
             {
               "kind": "form",
-              "labelJa": "やってみようp.1",
+              "labelJa": "やってみよう p.1",
               "labelEn": "Try the questions p.1",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSexl477easwUjz2ePpEyGOMWWIlplQHFWNRAvwlayO5llZ4PA/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
             },
             {
               "kind": "form",
-              "labelJa": "やってみようp.1（ローマ字）",
+              "labelJa": "やってみよう p.1（ローマ字）",
               "labelEn": "Try the questions p.1 (romaji)",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLScNzjo-z4UnH1Tg5tcgFai5yNEpfRZ7Iu9E5nc_AarE_JOuJw/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "romaji"
@@ -276,7 +339,7 @@
             },
             {
               "kind": "form",
-              "labelJa": "やってみようp.5",
+              "labelJa": "やってみよう p.5",
               "labelEn": "Try the questions p.5",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLScsY34BxnJyqehr29RMInapnpzAUp8-yYa3cEh796lHJQOwhQ/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
@@ -300,14 +363,14 @@
           "items": [
             {
               "kind": "form",
-              "labelJa": "やってみようp.10",
+              "labelJa": "やってみよう p.10",
               "labelEn": "Try the questions p.10",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSf2ZNq3gpDIbOpAJU1JwwM1qZnz71DQheH00pcVPSrEJgeDnA/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
             },
             {
               "kind": "form",
-              "labelJa": "やってみようp.11",
+              "labelJa": "やってみよう p.11",
               "labelEn": "Try the questions p.11",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSe6rBt7FLNefr15it_IlDNvdrCLGTOeLDVbcbp-Xs8AfCpYHA/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
@@ -341,15 +404,36 @@
           "candoEn": "Can listen to a family being introduced and understand who is who.",
           "items": [
             {
+              "kind": "video",
+              "labelJa": "きいて えらびましょう p.1",
+              "labelEn": "Listen and choose p.1",
+              "url": "https://www.youtube.com/watch?v=kTl5A0MyQEo",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "ききましょう p.1",
+              "labelEn": "Listen p.1",
+              "url": "https://www.youtube.com/watch?v=7YQE6pWfbBY",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.2",
+              "labelEn": "Listen to the conversation p.2",
+              "url": "https://www.youtube.com/watch?v=d3bOGa3P3rg",
+              "lang": "ja"
+            },
+            {
               "kind": "form",
-              "labelJa": "やってみようp.1",
+              "labelJa": "やってみよう p.1",
               "labelEn": "Try the questions p.1",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSfbBx29GRTW6zx6NNRpeZ6k8_D-TngyKrjX0GMXyu3hZfcwQg/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
             },
             {
               "kind": "form",
-              "labelJa": "やってみようpp.2-3",
+              "labelJa": "やってみよう pp.2-3",
               "labelEn": "Try the questions pp.2-3",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLScFkd5hegf_O7BmsgeoozKjBvHzKad1OkACMuXfn3-dcL-KSQ/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
@@ -362,6 +446,13 @@
           "candoJa": "住んでいるところや年齢などを質問したり、質問に答えたりすることができる",
           "candoEn": "Can ask and answer questions about where you live and your age.",
           "items": [
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.5",
+              "labelEn": "Listen to the conversation p.5",
+              "url": "https://www.youtube.com/watch?v=9KMcJtCSMr8",
+              "lang": "ja"
+            },
             {
               "kind": "video",
               "labelJa": "p.7",
@@ -385,7 +476,7 @@
             },
             {
               "kind": "form",
-              "labelJa": "やってみようp.5",
+              "labelJa": "やってみよう p.5",
               "labelEn": "Try the questions p.5",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSdT24MJ6zbIPZzLjTNcUEPRsdJa62aERZB-iiZ4bxAs2VAmrQ/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
@@ -399,8 +490,15 @@
           "candoEn": "Can ask and answer simple questions about a photograph, such as “who is that?”",
           "items": [
             {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.10",
+              "labelEn": "Listen to the conversation p.10",
+              "url": "https://www.youtube.com/watch?v=qUQjeOS_7s8",
+              "lang": "ja"
+            },
+            {
               "kind": "form",
-              "labelJa": "やってみようp.10",
+              "labelJa": "やってみよう p.10",
               "labelEn": "Try the questions p.10",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSdYBsEI1YTExorYGZ1NM6Syi-nJ-2BCAjpb8kP0OdEQFr0OYg/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
@@ -433,8 +531,15 @@
           "candoEn": "Can answer questions about foods you like and dislike.",
           "items": [
             {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.1",
+              "labelEn": "Listen to the conversation p.1",
+              "url": "https://www.youtube.com/watch?v=_-wytysZgls",
+              "lang": "ja"
+            },
+            {
               "kind": "form",
-              "labelJa": "やってみようp.1",
+              "labelJa": "やってみよう p.1",
               "labelEn": "Try the questions p.1",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLScIVtXJT13dh5-cn_eajSAMcZrR6cDli6Lr7dhIxzjc_9HuFw/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
@@ -448,15 +553,36 @@
           "candoEn": "Can ask and answer questions about Japanese food you like or dislike.",
           "items": [
             {
+              "kind": "video",
+              "labelJa": "ききましょう p.4",
+              "labelEn": "Listen p.4",
+              "url": "https://www.youtube.com/watch?v=N3p7Pk7zRZ8",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.5",
+              "labelEn": "Listen to the conversation p.5",
+              "url": "https://www.youtube.com/watch?v=8dC5aIpOsXM",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.5",
+              "labelEn": "Listen to the conversation p.5",
+              "url": "https://www.youtube.com/watch?v=gG6BecxAvd4",
+              "lang": "ja"
+            },
+            {
               "kind": "form",
-              "labelJa": "やってみようp.4",
+              "labelJa": "やってみよう p.4",
               "labelEn": "Try the questions p.4",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSdD8VfL2P6DD2yr5-QS31xoak385iBypqhN_gKRePH62RtVIg/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
             },
             {
               "kind": "form",
-              "labelJa": "やってみようp.5",
+              "labelJa": "やってみよう p.5",
               "labelEn": "Try the questions p.5",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLScYisL4gJGS_wDz_UKmD1lEaJOxMYKV6MLJNEn3DojxlQ6qhQ/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
@@ -470,15 +596,36 @@
           "candoEn": "Can respond when offered a drink, for example by saying what you want to drink.",
           "items": [
             {
+              "kind": "video",
+              "labelJa": "ききましょう p.8",
+              "labelEn": "Listen p.8",
+              "url": "https://www.youtube.com/watch?v=uuyy8CEqVWA",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.9",
+              "labelEn": "Listen to the conversation p.9",
+              "url": "https://www.youtube.com/watch?v=_9QtixBZ4TQ",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "きいて えらびましょう",
+              "labelEn": "Listen and choose",
+              "url": "https://www.youtube.com/watch?v=4BcH1vji6K4",
+              "lang": "ja"
+            },
+            {
               "kind": "form",
-              "labelJa": "やってみようp.8",
+              "labelJa": "やってみよう p.8",
               "labelEn": "Try the questions p.8",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSfzFTI89v1GiibGZKTQLyHcU5v2gPy60E1Q8mtOBMmtYyWuxA/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
             },
             {
               "kind": "form",
-              "labelJa": "やってみようp.9",
+              "labelJa": "やってみよう p.9",
               "labelEn": "Try the questions p.9",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSe1sK_OyBC0-ntPLywEm5m2y-h8i42fOLxXH2aaKARGznmcQA/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
@@ -492,6 +639,27 @@
           "candoEn": "Can ask and answer questions about what you eat for breakfast.",
           "items": [
             {
+              "kind": "video",
+              "labelJa": "きいて えらびましょう p.12",
+              "labelEn": "Listen and choose p.12",
+              "url": "https://www.youtube.com/watch?v=gxfFR3qKaQ8",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "ききましょう p.12",
+              "labelEn": "Listen p.12",
+              "url": "https://www.youtube.com/watch?v=jsVFtCpDcAk",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.13",
+              "labelEn": "Listen to the conversation p.13",
+              "url": "https://www.youtube.com/watch?v=RAcTjuyw0jg",
+              "lang": "ja"
+            },
+            {
               "kind": "script",
               "labelJa": "スクリプト動画",
               "labelEn": "Script video (Listen & Read Along)",
@@ -500,14 +668,14 @@
             },
             {
               "kind": "form",
-              "labelJa": "やってみようp.12",
+              "labelJa": "やってみよう p.12",
               "labelEn": "Try the questions p.12",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLScFXXICRTtLwE4l2UhGW6y_cISzyf05zwXxR3LiJKaSTL4qQw/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
             },
             {
               "kind": "form",
-              "labelJa": "やってみようp.13",
+              "labelJa": "やってみよう p.13",
               "labelEn": "Try the questions p.13",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSc7TpDyzIL8l6gWrtYjZDeTYxI7rYQKVnkTkhuvdWy4T5mDpQ/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
@@ -540,8 +708,15 @@
           "candoEn": "Can look at a menu in a fast food restaurant and understand what is available.",
           "items": [
             {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.1",
+              "labelEn": "Listen to the conversation p.1",
+              "url": "https://www.youtube.com/watch?v=cWBdayFvRic",
+              "lang": "ja"
+            },
+            {
               "kind": "form",
-              "labelJa": "やってみようp.1",
+              "labelJa": "やってみよう p.1",
               "labelEn": "Try the questions p.1",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSendncaO86ZYDxNzqMjAHgHdJt6nb64jrpu25EOsDNke2F4fg/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
@@ -555,8 +730,15 @@
           "candoEn": "Can order in a fast food restaurant.",
           "items": [
             {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.3",
+              "labelEn": "Listen to the conversation p.3",
+              "url": "https://www.youtube.com/watch?v=mo1H3Q5z208",
+              "lang": "ja"
+            },
+            {
               "kind": "form",
-              "labelJa": "やってみようp.3",
+              "labelJa": "やってみよう p.3",
               "labelEn": "Try the questions p.3",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSeyyaaULogM8mjVMmdGsa1CyUhR7Kk_Wt3CDDJNTWuxyLpBPg/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
@@ -570,8 +752,15 @@
           "candoEn": "Can ask and answer questions about what you want to eat when eating with other people.",
           "items": [
             {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.6",
+              "labelEn": "Listen to the conversation p.6",
+              "url": "https://www.youtube.com/watch?v=WOx1Ug_fmUo",
+              "lang": "ja"
+            },
+            {
               "kind": "form",
-              "labelJa": "やってみようp.6",
+              "labelJa": "やってみよう p.6",
               "labelEn": "Try the questions p.6",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSfa2zCEbb5pM5zKZm2qgzXUw6YUKn_RUtgwMB_9GKFKsJjJgg/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
@@ -585,6 +774,27 @@
           "candoEn": "Can order food at a restaurant and ask for a plate or glass, etc.",
           "items": [
             {
+              "kind": "video",
+              "labelJa": "ききましょう p.9",
+              "labelEn": "Listen p.9",
+              "url": "https://www.youtube.com/watch?v=lm3Mr_0fdTQ",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.10",
+              "labelEn": "Listen to the conversation p.10",
+              "url": "https://www.youtube.com/watch?v=fTxJPm8ScCg",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "きいて えらびましょう",
+              "labelEn": "Listen and choose",
+              "url": "https://www.youtube.com/watch?v=_RWsXu9VCdU",
+              "lang": "ja"
+            },
+            {
               "kind": "script",
               "labelJa": "スクリプト動画",
               "labelEn": "Script video (Listen & Read Along)",
@@ -593,14 +803,14 @@
             },
             {
               "kind": "form",
-              "labelJa": "やってみようp.9",
+              "labelJa": "やってみよう p.9",
               "labelEn": "Try the questions p.9",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSeb7mtf105_Lxw3kErdZmRux61qB8Iil46fJ92yXySpp6NMUw/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
             },
             {
               "kind": "form",
-              "labelJa": "やってみようp.10",
+              "labelJa": "やってみよう p.10",
               "labelEn": "Try the questions p.10",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSfLR-7ldPeJsYz-P6YC15UoXKAKjIRkBe6BiERa1ocfR80qeg/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
@@ -633,15 +843,36 @@
           "candoEn": "Can listen to simple explanations when being shown around a house and understand the layout.",
           "items": [
             {
+              "kind": "video",
+              "labelJa": "ききましょう p.1",
+              "labelEn": "Listen p.1",
+              "url": "https://www.youtube.com/watch?v=wf4JLH5j_6E",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.2",
+              "labelEn": "Listen to the conversation p.2",
+              "url": "https://www.youtube.com/watch?v=1-s7H__n3W8",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "きいて えらびましょう p.2",
+              "labelEn": "Listen and choose p.2",
+              "url": "https://www.youtube.com/watch?v=IHY61Bga9Xc",
+              "lang": "ja"
+            },
+            {
               "kind": "form",
-              "labelJa": "やってみようp.1",
+              "labelJa": "やってみよう p.1",
               "labelEn": "Try the questions p.1",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSfoEu2hG_Y9925Mim75tppZON64f1gq42h0r1ikqMB6s_v_HA/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
             },
             {
               "kind": "form",
-              "labelJa": "やってみようp.2",
+              "labelJa": "やってみよう p.2",
               "labelEn": "Try the questions p.2",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLScn2L3ToubnPHb2d3P-0cHkOgB57aGuxzgoU2bhCrU9WEZR6g/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
@@ -655,15 +886,36 @@
           "candoEn": "Can ask and check whether a house or room has everything you need.",
           "items": [
             {
+              "kind": "video",
+              "labelJa": "きいて えらびましょう p.4",
+              "labelEn": "Listen and choose p.4",
+              "url": "https://www.youtube.com/watch?v=El8FyPo8yFo",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "ききましょう p.4",
+              "labelEn": "Listen p.4",
+              "url": "https://www.youtube.com/watch?v=mVdgDh5QrYk",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.5",
+              "labelEn": "Listen to the conversation p.5",
+              "url": "https://www.youtube.com/watch?v=4veoVz5XTcQ",
+              "lang": "ja"
+            },
+            {
               "kind": "form",
-              "labelJa": "やってみようp.4",
+              "labelJa": "やってみよう p.4",
               "labelEn": "Try the questions p.4",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSdBd4S7JpsICVozfs6R1C1OOKFPfXI4bnVovtsnembeB_OpgQ/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
             },
             {
               "kind": "form",
-              "labelJa": "やってみようp.5",
+              "labelJa": "やってみよう p.5",
               "labelEn": "Try the questions p.5",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSc7sRdWA7Zui_3RS_37pZfdjg5dgWgRMpW0-ZbclvLoHpozxg/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
@@ -677,15 +929,36 @@
           "candoEn": "Can give a simple answer when asked where you live and what your house is like.",
           "items": [
             {
+              "kind": "video",
+              "labelJa": "きいて えらびましょう p.8",
+              "labelEn": "Listen and choose p.8",
+              "url": "https://www.youtube.com/watch?v=ET3VbJvxp1M",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "ききましょう p.8",
+              "labelEn": "Listen p.8",
+              "url": "https://www.youtube.com/watch?v=STtPbwccaa0",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.9",
+              "labelEn": "Listen to the conversation p.9",
+              "url": "https://www.youtube.com/watch?v=lKD6d1is6OI",
+              "lang": "ja"
+            },
+            {
               "kind": "form",
-              "labelJa": "やってみようp.8",
+              "labelJa": "やってみよう p.8",
               "labelEn": "Try the questions p.8",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSf7-r76hUqTqu3pOSwuJUoUP3HYw6HpM_8ULf1xdkcW6cxZNQ/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
             },
             {
               "kind": "form",
-              "labelJa": "やってみようp.9",
+              "labelJa": "やってみよう p.9",
               "labelEn": "Try the questions p.9",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSdtVP3zi4UakWhoWeo-gXDHVJR16iwMKC1gdAIbWfx1ckwIjQ/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
@@ -699,8 +972,15 @@
           "candoEn": "Can ask and answer questions about what kind of house you live in.",
           "items": [
             {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.12",
+              "labelEn": "Listen to the conversation p.12",
+              "url": "https://www.youtube.com/watch?v=I_jj-rZJbBE",
+              "lang": "ja"
+            },
+            {
               "kind": "form",
-              "labelJa": "やってみようpp.12-13",
+              "labelJa": "やってみよう pp.12-13",
               "labelEn": "Try the questions pp.12-13",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSeCCRQlVZqcge8Jiy1nsNH8tqrqQsvEyTA94dYr0pyD6RvPZw/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
@@ -715,7 +995,7 @@
           "items": [
             {
               "kind": "form",
-              "labelJa": "やってみようp.16-17",
+              "labelJa": "やってみよう p.16-17",
               "labelEn": "Try the questions p.16-17",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSdn5ayXL7AqOuNOiPWPQTo8S86NbZurNAV7FWfGQoGexYWYqA/viewform?usp=publish-editor",
               "lang": "ja"
@@ -741,15 +1021,43 @@
           "candoEn": "Can listen to a simple explanation when being shown around a room at work and understand what room it is.",
           "items": [
             {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.1",
+              "labelEn": "Listen to the conversation p.1",
+              "url": "https://www.youtube.com/watch?v=4hZQ-iNe0uU",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "ききましょう p.01",
+              "labelEn": "Listen p.01",
+              "url": "https://www.youtube.com/watch?v=dq5mtCOFTk4",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "ききましょう p.01",
+              "labelEn": "Listen p.01",
+              "url": "https://www.youtube.com/watch?v=Tb8VL2__K7Q",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.2",
+              "labelEn": "Listen to the conversation p.2",
+              "url": "https://www.youtube.com/watch?v=pQAaJrWLg_o",
+              "lang": "ja"
+            },
+            {
               "kind": "form",
-              "labelJa": "やってみようp.1",
+              "labelJa": "やってみよう p.1",
               "labelEn": "Try the questions p.1",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSdoKaPzlg6vW0OeHucQhco4l3fjk9hYPh_lCQ2mJAoNjhJnHg/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
             },
             {
               "kind": "form",
-              "labelJa": "やってみようp.2",
+              "labelJa": "やってみよう p.2",
               "labelEn": "Try the questions p.2",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSf7aqonH8pXQ--vPARqgs8I1nGzEosAPSr3a1ze32nuY3u2IA/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
@@ -763,8 +1071,15 @@
           "candoEn": "Can ask and answer questions about where someone is.",
           "items": [
             {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.4",
+              "labelEn": "Listen to the conversation p.4",
+              "url": "https://www.youtube.com/watch?v=zsn_RJlNPes",
+              "lang": "ja"
+            },
+            {
               "kind": "form",
-              "labelJa": "やってみようp.4",
+              "labelJa": "やってみよう p.4",
               "labelEn": "Try the questions p.4",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSfF5Enjy1AZB6jPZ2KKHonZuF9JbmCWrbyqX1zqa_W_mGc-nw/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
@@ -778,15 +1093,36 @@
           "candoEn": "Can ask and answer questions about where some equipment is, for example at work.",
           "items": [
             {
+              "kind": "video",
+              "labelJa": "きいて えらびましょう p.7",
+              "labelEn": "Listen and choose p.7",
+              "url": "https://www.youtube.com/watch?v=N4WYax3kXKk",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "ききましょう p.7",
+              "labelEn": "Listen p.7",
+              "url": "https://www.youtube.com/watch?v=3QbMvQhj_P4",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.8",
+              "labelEn": "Listen to the conversation p.8",
+              "url": "https://www.youtube.com/watch?v=GmKLuaPmCuk",
+              "lang": "ja"
+            },
+            {
               "kind": "form",
-              "labelJa": "やってみようp.7",
+              "labelJa": "やってみよう p.7",
               "labelEn": "Try the questions p.7",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSefv5ZxpPCVjBfIdI9vpkSi3yNKlAdHMOXKrjduvGrs-_PU5g/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
             },
             {
               "kind": "form",
-              "labelJa": "やってみようpp.8-9",
+              "labelJa": "やってみよう pp.8-9",
               "labelEn": "Try the questions pp.8-9",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSdtpwQlFEOvcF8dznKt8tL9Fy1-dkX3jcXgIw3esxbqZjO0qQ/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
@@ -819,15 +1155,43 @@
           "candoEn": "Can ask and answer questions about when you get up and when you sleep.",
           "items": [
             {
+              "kind": "video",
+              "labelJa": "きいて えらびましょう p.01",
+              "labelEn": "Listen and choose p.01",
+              "url": "https://www.youtube.com/watch?v=DgO82kE6wYw",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "ききましょう p.01",
+              "labelEn": "Listen p.01",
+              "url": "https://www.youtube.com/watch?v=HCSlsAFgtqk",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.02",
+              "labelEn": "Listen to the conversation p.02",
+              "url": "https://www.youtube.com/watch?v=VDoPcQVrQ6U",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.2",
+              "labelEn": "Listen to the conversation p.2",
+              "url": "https://www.youtube.com/watch?v=xB1hd6K00iU",
+              "lang": "ja"
+            },
+            {
               "kind": "form",
-              "labelJa": "やってみようp.1",
+              "labelJa": "やってみよう p.1",
               "labelEn": "Try the questions p.1",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSfsn3cYTw5RykSfaoIQSzqAu4Nkyc3AE2B4Q2tQaowUf7knCw/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
             },
             {
               "kind": "form",
-              "labelJa": "やってみようp.2",
+              "labelJa": "やってみよう p.2",
               "labelEn": "Try the questions p.2",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSfQ2lgLZzk50Q6yoCv5G6Zg-Vwe4mNhBp6-5P7mP63g_tyslA/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
@@ -841,8 +1205,15 @@
           "candoEn": "Can listen to and understand a simple explanation of a daily schedule at work.",
           "items": [
             {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.5",
+              "labelEn": "Listen to the conversation p.5",
+              "url": "https://www.youtube.com/watch?v=7WR5N2qmxek",
+              "lang": "ja"
+            },
+            {
               "kind": "form",
-              "labelJa": "やってみようp.5",
+              "labelJa": "やってみよう p.5",
               "labelEn": "Try the questions p.5",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLScLiFf3MRrNtkCAMOS8iSZJ5aUDf6PJdv9nvnwKKwpjtmYAYA/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
@@ -856,8 +1227,15 @@
           "candoEn": "Can look at a whiteboard at work and mostly understand other people’s schedules.",
           "items": [
             {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.8",
+              "labelEn": "Listen to the conversation p.8",
+              "url": "https://www.youtube.com/watch?v=AlBUfG7yzpc",
+              "lang": "ja"
+            },
+            {
               "kind": "form",
-              "labelJa": "やってみようp.7",
+              "labelJa": "やってみよう p.7",
               "labelEn": "Try the questions p.7",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSeL39m2b1vsIfynyY77yQgpojcBhrrmL28fyZAOxdsyRYf6-w/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
@@ -871,15 +1249,36 @@
           "candoEn": "Can ask and answer questions about when you are available to decide on a schedule.",
           "items": [
             {
+              "kind": "video",
+              "labelJa": "きいて えらびましょう p.08",
+              "labelEn": "Listen and choose p.08",
+              "url": "https://www.youtube.com/watch?v=Ogr4r87Oezc",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "ききましょう p.08",
+              "labelEn": "Listen p.08",
+              "url": "https://www.youtube.com/watch?v=LSeuGkor9cE",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.9",
+              "labelEn": "Listen to the conversation p.9",
+              "url": "https://www.youtube.com/watch?v=ZbdEV1JcjJY",
+              "lang": "ja"
+            },
+            {
               "kind": "form",
-              "labelJa": "やってみようp.8",
+              "labelJa": "やってみよう p.8",
               "labelEn": "Try the questions p.8",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSfh3YXerTuvaRABKFKbV4yk1piDWCVyo7a67Q3WDULH4p48pQ/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
             },
             {
               "kind": "form",
-              "labelJa": "やってみようp.9",
+              "labelJa": "やってみよう p.9",
               "labelEn": "Try the questions p.9",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLScQsDaOJYmGhXYSr4t9-kIDMDSZixQT8eftPoj3qrVX2coIJA/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
@@ -905,8 +1304,29 @@
           "candoEn": "Can listen to short and simple instructions at work and understand what to do.",
           "items": [
             {
+              "kind": "video",
+              "labelJa": "きいて えらびましょう p.1",
+              "labelEn": "Listen and choose p.1",
+              "url": "https://www.youtube.com/watch?v=dFqJQVwToes",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "ききましょう p.1",
+              "labelEn": "Listen p.1",
+              "url": "https://www.youtube.com/watch?v=jArkI25Y8JM",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう",
+              "labelEn": "Listen to the conversation",
+              "url": "https://www.youtube.com/watch?v=8ctVALliSoA",
+              "lang": "ja"
+            },
+            {
               "kind": "form",
-              "labelJa": "やってみようp.1",
+              "labelJa": "やってみよう p.1",
               "labelEn": "Try the questions p.1",
               "url": "https://docs.google.com/forms/d/1lW1HE9AzzPbNu-nAidQ6ZPQbkKP52LMasAVB8LrP8sk/viewform",
               "lang": "ja"
@@ -920,8 +1340,15 @@
           "candoEn": "Can confirm and ask someone to repeat the important points when you receive instructions at work.",
           "items": [
             {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.3",
+              "labelEn": "Listen to the conversation p.3",
+              "url": "https://www.youtube.com/watch?v=gT4tUlCTMnw",
+              "lang": "ja"
+            },
+            {
               "kind": "form",
-              "labelJa": "やってみようp.3",
+              "labelJa": "やってみよう p.3",
               "labelEn": "Try the questions p.3",
               "url": "https://docs.google.com/forms/d/1jZWsZZFv3nAyZEGjkK9gfWLlWs66g1R9h4Dk0xzRros/viewform",
               "lang": "ja"
@@ -936,7 +1363,7 @@
           "items": [
             {
               "kind": "form",
-              "labelJa": "やってみようpp.7-8",
+              "labelJa": "やってみよう pp.7-8",
               "labelEn": "Try the questions pp.7-8",
               "url": "https://docs.google.com/forms/d/1JfwzOhbPiY_oBbOW6O7iwxwUSZS5uAHRk7or5oXMtDI/viewform",
               "lang": "ja"
@@ -950,15 +1377,36 @@
           "candoEn": "Can ask someone to lend you something at work.",
           "items": [
             {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.9",
+              "labelEn": "Listen to the conversation p.9",
+              "url": "https://www.youtube.com/watch?v=Mm4-vlWlCTw",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "きいて えらびましょう p.09",
+              "labelEn": "Listen and choose p.09",
+              "url": "https://www.youtube.com/watch?v=x6yu88JZkks",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "ききましょう p.09",
+              "labelEn": "Listen p.09",
+              "url": "https://www.youtube.com/watch?v=i1D1FMMkKp8",
+              "lang": "ja"
+            },
+            {
               "kind": "form",
-              "labelJa": "やってみようp.9",
+              "labelJa": "やってみよう p.9",
               "labelEn": "Try the questions p.9",
               "url": "https://docs.google.com/forms/d/1j5zizA14T3xaXNr8Antbg9OrWeuVFEBVM8qr_aQqB00/viewform",
               "lang": "ja"
             },
             {
               "kind": "form",
-              "labelJa": "やってみようp.10",
+              "labelJa": "やってみよう p.10",
               "labelEn": "Try the questions p.10",
               "url": "https://docs.google.com/forms/d/1SP2LccDEu6zuamqu53swHJMF4gT25i87uiVpegnc9kA/viewform",
               "lang": "ja"
@@ -986,8 +1434,15 @@
           "candoEn": "Can give a simple answer when asked about your hobbies.",
           "items": [
             {
+              "kind": "video",
+              "labelJa": "きいて えらびましょう p.1",
+              "labelEn": "Listen and choose p.1",
+              "url": "https://www.youtube.com/watch?v=SwM9lmz69SE",
+              "lang": "ja"
+            },
+            {
               "kind": "form",
-              "labelJa": "やってみようp.1",
+              "labelJa": "やってみよう p.1",
               "labelEn": "Try the questions p.1",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSc4g4eAlndPe3qpGbMiOMawpJ1PAFQidJNnPBTS2ak6mCSrCA/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
@@ -1001,8 +1456,15 @@
           "candoEn": "Can ask and answer questions about your hobbies and favorite things to do.",
           "items": [
             {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.4",
+              "labelEn": "Listen to the conversation p.4",
+              "url": "https://www.youtube.com/watch?v=_ZwQLmh4OSI",
+              "lang": "ja"
+            },
+            {
               "kind": "form",
-              "labelJa": "やってみようpp.4-5",
+              "labelJa": "やってみよう pp.4-5",
               "labelEn": "Try the questions pp.4-5",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSfi-F9AHZ3xnjmd2vWm3P_i9A1UUhyEr3CsFFS1tbQ1LCV67g/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
@@ -1016,15 +1478,36 @@
           "candoEn": "Can ask and answer questions about what you do on your days off.",
           "items": [
             {
+              "kind": "video",
+              "labelJa": "きいて えらびましょう p.9",
+              "labelEn": "Listen and choose p.9",
+              "url": "https://www.youtube.com/watch?v=FfmnZBMHOVQ",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "ききましょう p.9",
+              "labelEn": "Listen p.9",
+              "url": "https://www.youtube.com/watch?v=M91RsxE78cI",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.10",
+              "labelEn": "Listen to the conversation p.10",
+              "url": "https://www.youtube.com/watch?v=k3juVMb2laY",
+              "lang": "ja"
+            },
+            {
               "kind": "form",
-              "labelJa": "やってみようp.9",
+              "labelJa": "やってみよう p.9",
               "labelEn": "Try the questions p.9",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSf9G_Q3LRlw2w_jZolUktAqwXsZFjjBCpiqu_9UxffXOO6xcA/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
             },
             {
               "kind": "form",
-              "labelJa": "やってみようpp.10-11",
+              "labelJa": "やってみよう pp.10-11",
               "labelEn": "Try the questions pp.10-11",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLScLL6TtO5jz1oCdIlRNXeDpE6WdZax-WwJRaZVE7jodLU8zig/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
@@ -1039,7 +1522,7 @@
           "items": [
             {
               "kind": "form",
-              "labelJa": "やってみようp.14",
+              "labelJa": "やってみよう p.14",
               "labelEn": "Try the questions p.14",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSd--e8GQyfpK1kGrWaBpS7_qYdoUGqVN2ZhmZCQX7BUrMDlCg/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
@@ -1060,15 +1543,29 @@
           "candoEn": "Can read an event notice and find the important information, such as the date, time, and place.",
           "items": [
             {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.3",
+              "labelEn": "Listen to the conversation p.3",
+              "url": "https://www.youtube.com/watch?v=iLuk_IfnqOI",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "ききましょう p.3",
+              "labelEn": "Listen p.3",
+              "url": "https://www.youtube.com/watch?v=8UD4BCXY5uM",
+              "lang": "ja"
+            },
+            {
               "kind": "form",
-              "labelJa": "やってみようp.1",
+              "labelJa": "やってみよう p.1",
               "labelEn": "Try the questions p.1",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSeLLzbJkZN2wAJ6co1Vnpfpk0PW8WDS3r88n2XqeL2jI18KEA/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
             },
             {
               "kind": "form",
-              "labelJa": "やってみようp.3",
+              "labelJa": "やってみよう p.3",
               "labelEn": "Try the questions p.3",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLScBN13bV5FKxp6yTBuZZdFLVlgnaOzG-OPOqAprrQmW8LXA8Q/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
@@ -1082,15 +1579,36 @@
           "candoEn": "Can ask and answer questions about whether you are going to an event, etc.",
           "items": [
             {
+              "kind": "video",
+              "labelJa": "きいて えらびましょう p.4",
+              "labelEn": "Listen and choose p.4",
+              "url": "https://www.youtube.com/watch?v=1ZdPGzPStsg",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "ききましょう p.4",
+              "labelEn": "Listen p.4",
+              "url": "https://www.youtube.com/watch?v=uj3sGwzImb4",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.5",
+              "labelEn": "Listen to the conversation p.5",
+              "url": "https://www.youtube.com/watch?v=koxJtHNhx_k",
+              "lang": "ja"
+            },
+            {
               "kind": "form",
-              "labelJa": "やってみようp.4",
+              "labelJa": "やってみよう p.4",
               "labelEn": "Try the questions p.4",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLScrW2ThkQDBmT-VjTOFyl3BJ7lYBwjHTJJa-j0zaOpCyjK2Ig/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
             },
             {
               "kind": "form",
-              "labelJa": "やってみようp.5-6",
+              "labelJa": "やってみよう p.5-6",
               "labelEn": "Try the questions p.5-6",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSdApRcoE3NPaeMcqP3CXe9Qj7TliOHOA2YL95Bg43UE7wxqdg/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
@@ -1104,8 +1622,15 @@
           "candoEn": "Can say when you are available, when you are inviting someone to something, or being invited.",
           "items": [
             {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.9",
+              "labelEn": "Listen to the conversation p.9",
+              "url": "https://www.youtube.com/watch?v=N-srvssI8ao",
+              "lang": "ja"
+            },
+            {
               "kind": "form",
-              "labelJa": "やってみようp.9",
+              "labelJa": "やってみよう p.9",
               "labelEn": "Try the questions p.9",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSdNbx6jGHkRSEPA-swJ0TB25ZDlJnj32cTqJiQh5ItyZbRJwQ/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
@@ -1120,7 +1645,7 @@
           "items": [
             {
               "kind": "form",
-              "labelJa": "やってみようp.13",
+              "labelJa": "やってみよう p.13",
               "labelEn": "Try the questions p.13",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLScJXyB-AIXh2G5F0k9ocgjFUeSXJWa3qYu_iu9jXHuHKb6dHw/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
@@ -1141,15 +1666,36 @@
           "candoEn": "Can ask whether a train or bus is going to where you want to go and understand the answer.",
           "items": [
             {
+              "kind": "video",
+              "labelJa": "きいて えらびましょう p.1",
+              "labelEn": "Listen and choose p.1",
+              "url": "https://www.youtube.com/watch?v=aHDRSDpmHfA",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "ききましょう p.1",
+              "labelEn": "Listen p.1",
+              "url": "https://www.youtube.com/watch?v=JyAzs9y4Lqk",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.2",
+              "labelEn": "Listen to the conversation p.2",
+              "url": "https://www.youtube.com/watch?v=WVTGlhcgeBo",
+              "lang": "ja"
+            },
+            {
               "kind": "form",
-              "labelJa": "やってみようp.1",
+              "labelJa": "やってみよう p.1",
               "labelEn": "Try the questions p.1",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSciY-0dNCOsC2YVrllH5J0q9ouvRC7ZLeK4fS81ezp9qilV2Q/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
             },
             {
               "kind": "form",
-              "labelJa": "やってみようp.2",
+              "labelJa": "やってみよう p.2",
               "labelEn": "Try the questions p.2",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSfjw7W-k344gY7aAaS1DD3gTWY1o-SIZrZOnVpJ8loxwFvhVA/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
@@ -1163,8 +1709,22 @@
           "candoEn": "Can listen to a station name being announced on a train, and ask someone if you don’t really understand it.",
           "items": [
             {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.4",
+              "labelEn": "Listen to the conversation p.4",
+              "url": "https://www.youtube.com/watch?v=pQljcu8b8UI",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.5",
+              "labelEn": "Listen to the conversation p.5",
+              "url": "https://www.youtube.com/watch?v=vzJrNUHivIg",
+              "lang": "ja"
+            },
+            {
               "kind": "form",
-              "labelJa": "やってみようp.5",
+              "labelJa": "やってみよう p.5",
               "labelEn": "Try the questions p.5",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSd2Myz3o-cV36XbHBL-mjBSKrQ_jWDWtgzbjeoqPDrmRZRb5w/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
@@ -1178,22 +1738,43 @@
           "candoEn": "Can say how you go to work, and how long it takes.",
           "items": [
             {
+              "kind": "video",
+              "labelJa": "きいて えらびましょう p.8",
+              "labelEn": "Listen and choose p.8",
+              "url": "https://www.youtube.com/watch?v=1sQK-5BsGic",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "ききましょう p.8",
+              "labelEn": "Listen p.8",
+              "url": "https://www.youtube.com/watch?v=inKyCOZ_OeM",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.9",
+              "labelEn": "Listen to the conversation p.9",
+              "url": "https://www.youtube.com/watch?v=8T1CmVTcRQI",
+              "lang": "ja"
+            },
+            {
               "kind": "form",
-              "labelJa": "やってみようp.8",
+              "labelJa": "やってみよう p.8",
               "labelEn": "Try the questions p.8",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSfEn-TUfebeTE1TSPKml3F_NP6JMe8YJyMdeQpdMFfBMrQs_w/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
             },
             {
               "kind": "form",
-              "labelJa": "やってみようp.9-10",
+              "labelJa": "やってみよう p.9-10",
               "labelEn": "Try the questions p.9-10",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSfkpFCVYDMw7ONGEtI5qIdSzafHQBtarA03tWbxRD38Z5bnAw/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
             },
             {
               "kind": "form",
-              "labelJa": "やってみようp.9記述式",
+              "labelJa": "やってみよう p.9記述式",
               "labelEn": "Try the questions p.9記述式",
               "url": "https://docs.google.com/forms/d/1ec6c-sdNIoKPpsquxb6cVtVrxv5ZNiv0itG70pExxJw/viewform",
               "lang": "ja"
@@ -1207,8 +1788,15 @@
           "candoEn": "Can ask questions about how to get to your destination and understand the answers.",
           "items": [
             {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.13",
+              "labelEn": "Listen to the conversation p.13",
+              "url": "https://www.youtube.com/watch?v=-R6dZzDDCFU",
+              "lang": "ja"
+            },
+            {
               "kind": "form",
-              "labelJa": "やってみようpp.13-14",
+              "labelJa": "やってみよう pp.13-14",
               "labelEn": "Try the questions pp.13-14",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLScKDc34hrmLjc9X6JPspybwd_LGhnblo98vGioGUwIgSmr49Q/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
@@ -1223,7 +1811,7 @@
           "items": [
             {
               "kind": "form",
-              "labelJa": "やってみようpp.16-17",
+              "labelJa": "やってみよう pp.16-17",
               "labelEn": "Try the questions pp.16-17",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSeK9_rJV9AwuYcBJTZJuUoJy1KIrv0QCBvF-Sg7QDb27X5_Xg/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
@@ -1244,8 +1832,15 @@
           "candoEn": "Can ask where the toilets or an ATM, etc., are.",
           "items": [
             {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.1",
+              "labelEn": "Listen to the conversation p.1",
+              "url": "https://www.youtube.com/watch?v=hqIU-ds9S2M",
+              "lang": "ja"
+            },
+            {
               "kind": "form",
-              "labelJa": "やってみようpp.1-2",
+              "labelJa": "やってみよう pp.1-2",
               "labelEn": "Try the questions pp.1-2",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSdkq15QY1kyHw8CK_kQL_QMhRc01_H6K3qssU2Vw-FgOg5pcQ/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
@@ -1259,15 +1854,50 @@
           "candoEn": "Can tell someone on the phone where you are.",
           "items": [
             {
+              "kind": "video",
+              "labelJa": "きいて えらびましょう p.5",
+              "labelEn": "Listen and choose p.5",
+              "url": "https://www.youtube.com/watch?v=0U1-_6fpzpU",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "きいて えらびましょう p.5",
+              "labelEn": "Listen and choose p.5",
+              "url": "https://www.youtube.com/watch?v=XHUgR2BrV1o",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "ききましょう p.5",
+              "labelEn": "Listen p.5",
+              "url": "https://www.youtube.com/watch?v=7jG0_ziELug",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "ききましょう p.5",
+              "labelEn": "Listen p.5",
+              "url": "https://www.youtube.com/watch?v=kxXwbN7VoWg",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.6",
+              "labelEn": "Listen to the conversation p.6",
+              "url": "https://www.youtube.com/watch?v=ps_PjqD3-h0",
+              "lang": "ja"
+            },
+            {
               "kind": "form",
-              "labelJa": "やってみようp.5",
+              "labelJa": "やってみよう p.5",
               "labelEn": "Try the questions p.5",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSeVH2r0wSsNwc3qSqirgibFoDs8MMDA7KUuWDZC2yEK4u_cRQ/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
             },
             {
               "kind": "form",
-              "labelJa": "やってみようp.6",
+              "labelJa": "やってみよう p.6",
               "labelEn": "Try the questions p.6",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLScUO-lin7vh16ZQr6lnX0j9hfMTvbu97892WXOqiW4M4Q2GtA/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
@@ -1281,15 +1911,29 @@
           "candoEn": "Can tell someone your impressions when they show you around town.",
           "items": [
             {
+              "kind": "video",
+              "labelJa": "ききましょう p.9",
+              "labelEn": "Listen p.9",
+              "url": "https://www.youtube.com/watch?v=0MGz9MmQG20",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "きいて えらびましょう p.10",
+              "labelEn": "Listen and choose p.10",
+              "url": "https://www.youtube.com/watch?v=X5spT_zgTck",
+              "lang": "ja"
+            },
+            {
               "kind": "form",
-              "labelJa": "やってみようp.9",
+              "labelJa": "やってみよう p.9",
               "labelEn": "Try the questions p.9",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSdoGBiOLu6szev5JuvIZv1Ps51x38OWowM8iGzJaYGJQh4Dmg/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
             },
             {
               "kind": "form",
-              "labelJa": "やってみようp.10",
+              "labelJa": "やってみよう p.10",
               "labelEn": "Try the questions p.10",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSfH7cZWn7HcO-2CsDNAG0zUStXhD0O4R0xnMpBOuGgVTDDRhg/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
@@ -1304,14 +1948,14 @@
           "items": [
             {
               "kind": "form",
-              "labelJa": "やってみようp.13",
+              "labelJa": "やってみよう p.13",
               "labelEn": "Try the questions p.13",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSeTmdgMes7-_tXY-fcbNG9AA20czcuAiH-rldMfcTeHXdwFig/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
             },
             {
               "kind": "form",
-              "labelJa": "やってみようp.14",
+              "labelJa": "やってみよう p.14",
               "labelEn": "Try the questions p.14",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSdJRte2qc4HDfitLvGsMuFBQx2deCBa9qPxubHaLqoavMKoiA/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
@@ -1332,15 +1976,36 @@
           "candoEn": "Can ask someone where to buy something and understand the answer.",
           "items": [
             {
+              "kind": "video",
+              "labelJa": "きいて えらびましょう p.1",
+              "labelEn": "Listen and choose p.1",
+              "url": "https://www.youtube.com/watch?v=UL_NUBqtRsY",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "ききましょう p.1",
+              "labelEn": "Listen p.1",
+              "url": "https://www.youtube.com/watch?v=HsAaSKwsBzY",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.2",
+              "labelEn": "Listen to the conversation p.2",
+              "url": "https://www.youtube.com/watch?v=RpyxTNDx4qo",
+              "lang": "ja"
+            },
+            {
               "kind": "form",
-              "labelJa": "やってみようp.1",
+              "labelJa": "やってみよう p.1",
               "labelEn": "Try the questions p.1",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSfBdYqnK7HgxEIHaCZUWVG1MQqr3vmrb-DNCUOU7ZazpDXYxA/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
             },
             {
               "kind": "form",
-              "labelJa": "やってみようp.2",
+              "labelJa": "やってみよう p.2",
               "labelEn": "Try the questions p.2",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSd_bFK12G8N6KqG4UV16Z3cJy1WoqKYwhWsV7A81EwMBze3Cw/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
@@ -1354,8 +2019,15 @@
           "candoEn": "Can look at the floor guide for a store and find where to go for the item you want.",
           "items": [
             {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.4",
+              "labelEn": "Listen to the conversation p.4",
+              "url": "https://www.youtube.com/watch?v=rcdBfrsUfs8",
+              "lang": "ja"
+            },
+            {
               "kind": "form",
-              "labelJa": "やってみようpp.4-5",
+              "labelJa": "やってみよう pp.4-5",
               "labelEn": "Try the questions pp.4-5",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLScfWN4TQc2aREMjIKRXKxjDVDNVWLz_IwwIeiUbBzyP1mmlZg/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
@@ -1370,6 +2042,13 @@
           "items": [
             {
               "kind": "video",
+              "labelJa": "かいわを ききましょう p.6",
+              "labelEn": "Listen to the conversation p.6",
+              "url": "https://www.youtube.com/watch?v=dbMp0gy-u3U",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
               "labelJa": "p.8",
               "labelEn": "p.8",
               "url": "https://youtu.be/LlkyI2EEW-o",
@@ -1377,7 +2056,7 @@
             },
             {
               "kind": "form",
-              "labelJa": "やってみようp.6",
+              "labelJa": "やってみよう p.6",
               "labelEn": "Try the questions p.6",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSdbDzXU3xgs7gzr955CTE0mIDvbDthM8JuQuovz0y80laiT8g/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
@@ -1391,15 +2070,43 @@
           "candoEn": "Can exchange simple comments about products with a friend while shopping.",
           "items": [
             {
+              "kind": "video",
+              "labelJa": "きいて えらびましょう p.10",
+              "labelEn": "Listen and choose p.10",
+              "url": "https://www.youtube.com/watch?v=XBPwtOQbyds",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "ききましょう p.10",
+              "labelEn": "Listen p.10",
+              "url": "https://www.youtube.com/watch?v=AmafUpddQnU",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "ききましょう p.10",
+              "labelEn": "Listen p.10",
+              "url": "https://www.youtube.com/watch?v=ilBJv9iaDUg",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.11",
+              "labelEn": "Listen to the conversation p.11",
+              "url": "https://www.youtube.com/watch?v=pKpmwO-dq54",
+              "lang": "ja"
+            },
+            {
               "kind": "form",
-              "labelJa": "やってみようp.10",
+              "labelJa": "やってみよう p.10",
               "labelEn": "Try the questions p.10",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSe7tdluhb7H9ChuDH-93mUbiEFypsPhRmaVyCqUTf0XyX82qg/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
             },
             {
               "kind": "form",
-              "labelJa": "やってみようpp.11-12",
+              "labelJa": "やってみよう pp.11-12",
               "labelEn": "Try the questions pp.11-12",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSfvJWEYsjMZF1lkO6IEQRtWHb_70o4_IWqZetI6LHigMP8Yqw/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
@@ -1427,15 +2134,57 @@
           "candoEn": "Can listen to and understand the price of a product.",
           "items": [
             {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.1",
+              "labelEn": "Listen to the conversation p.1",
+              "url": "https://www.youtube.com/watch?v=h2Ou3IUGo9M",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.2",
+              "labelEn": "Listen to the conversation p.2",
+              "url": "https://www.youtube.com/watch?v=tFBlYJsHtWI",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.2",
+              "labelEn": "Listen to the conversation p.2",
+              "url": "https://www.youtube.com/watch?v=Zvp7A9FHzd0",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.2",
+              "labelEn": "Listen to the conversation p.2",
+              "url": "https://www.youtube.com/watch?v=SFVDpUWBvYk",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "きいて えらびましょう p.2",
+              "labelEn": "Listen and choose p.2",
+              "url": "https://www.youtube.com/watch?v=DparVDH9U7c",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.3",
+              "labelEn": "Listen to the conversation p.3",
+              "url": "https://www.youtube.com/watch?v=hAOBFjDCc9c",
+              "lang": "ja"
+            },
+            {
               "kind": "form",
-              "labelJa": "やってみようp.1",
+              "labelJa": "やってみよう p.1",
               "labelEn": "Try the questions p.1",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLScf1ICjhnVgzK7nyFCykHrqFh0LIfVs3VVc_6aLo41YVpi08w/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
             },
             {
               "kind": "form",
-              "labelJa": "やってみようp.2",
+              "labelJa": "やってみよう p.2",
               "labelEn": "Try the questions p.2",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSf5w5k2mavB1QUxgLW2mwu-LIkcA_fPkptKL2Y_vvkyFfqzvQ/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
@@ -1449,8 +2198,15 @@
           "candoEn": "Can ask store staff the price of something and understand the answer.",
           "items": [
             {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.4",
+              "labelEn": "Listen to the conversation p.4",
+              "url": "https://www.youtube.com/watch?v=4ZYqAwor1c4",
+              "lang": "ja"
+            },
+            {
               "kind": "form",
-              "labelJa": "やってみようpp.4-5",
+              "labelJa": "やってみよう pp.4-5",
               "labelEn": "Try the questions pp.4-5",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSci7zxYaVf5PGN4K2L5w5Ng73_3YWmlsSHxeLKHeHqhDLQjNA/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
@@ -1464,8 +2220,15 @@
           "candoEn": "Can say how much / many you need when shopping.",
           "items": [
             {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.8",
+              "labelEn": "Listen to the conversation p.8",
+              "url": "https://www.youtube.com/watch?v=M4yr41TEF_k",
+              "lang": "ja"
+            },
+            {
               "kind": "form",
-              "labelJa": "やってみようpp.8-9",
+              "labelJa": "やってみよう pp.8-9",
               "labelEn": "Try the questions pp.8-9",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSdibt9qZNELsqMCAtnW3Ihf_TrHcmSE8OARt4K5BpaKLbH-uQ/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
@@ -1479,8 +2242,15 @@
           "candoEn": "Can answer questions at a convenience store checkout, such as “Do you want chopsticks?” and “Would you like a bag?”",
           "items": [
             {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.12",
+              "labelEn": "Listen to the conversation p.12",
+              "url": "https://www.youtube.com/watch?v=c3YvSwmvxDs",
+              "lang": "ja"
+            },
+            {
               "kind": "form",
-              "labelJa": "やってみようpp.12-13",
+              "labelJa": "やってみよう pp.12-13",
               "labelEn": "Try the questions pp.12-13",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSddBAu5Z34onIcf1JuDtan2no0SzzEmB5MkItjAP2Qka9iqbQ/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
@@ -1495,7 +2265,7 @@
           "items": [
             {
               "kind": "form",
-              "labelJa": "やってみようpp.17-18",
+              "labelJa": "やってみよう pp.17-18",
               "labelEn": "Try the questions pp.17-18",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSeWsbfFWpnh2dQN8jfP4llqLj7inM68GyYlWxTb_LkMoHqvHw/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
@@ -1516,15 +2286,29 @@
           "candoEn": "Can give a simple answer when asked what you did on your day off.",
           "items": [
             {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.1",
+              "labelEn": "Listen to the conversation p.1",
+              "url": "https://www.youtube.com/watch?v=Li9mRxpN9bA",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.1",
+              "labelEn": "Listen to the conversation p.1",
+              "url": "https://www.youtube.com/watch?v=kKzYzhw1VAs",
+              "lang": "ja"
+            },
+            {
               "kind": "form",
-              "labelJa": "やってみようp.1",
+              "labelJa": "やってみよう p.1",
               "labelEn": "Try the questions p.1",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSet4-QJUjOCHJWA3y5aHQrrbFOmjVEPrZDYxSugaXQtpFAlPA/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
             },
             {
               "kind": "form",
-              "labelJa": "やってみようp.3",
+              "labelJa": "やってみよう p.3",
               "labelEn": "Try the questions p.3",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSe_nctRjSaiCi9rw09xJEAbNyihZV13kM8OES7zZjmNzwYo5w/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
@@ -1538,8 +2322,15 @@
           "candoEn": "Can ask and answer questions about what you did on your day off and your impressions.",
           "items": [
             {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.4",
+              "labelEn": "Listen to the conversation p.4",
+              "url": "https://www.youtube.com/watch?v=c8jVUPRI3Z0",
+              "lang": "ja"
+            },
+            {
               "kind": "form",
-              "labelJa": "やってみようpp.4-5",
+              "labelJa": "やってみよう pp.4-5",
               "labelEn": "Try the questions pp.4-5",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSeCF3flxXEnQA34rwkUUyOSJLd4x8VLQJ9PDk8KBi5rCuxc9A/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
@@ -1553,8 +2344,15 @@
           "candoEn": "Can read a simple social media post and understand what the person did with help from a photograph.",
           "items": [
             {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.9",
+              "labelEn": "Listen to the conversation p.9",
+              "url": "https://www.youtube.com/watch?v=VF3u4VFWGEI",
+              "lang": "ja"
+            },
+            {
               "kind": "form",
-              "labelJa": "やってみようpp.9-10",
+              "labelJa": "やってみよう pp.9-10",
               "labelEn": "Try the questions pp.9-10",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSeX3E0zSjUO3QOGSnVWTSL4DGEhx1C6V7-8LULS3Fnl1qTbHg/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
@@ -1589,8 +2387,15 @@
           "candoEn": "Can ask and answer questions about what you want to do on your days off.",
           "items": [
             {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.1",
+              "labelEn": "Listen to the conversation p.1",
+              "url": "https://www.youtube.com/watch?v=rMAf2-piJM0",
+              "lang": "ja"
+            },
+            {
               "kind": "form",
-              "labelJa": "やってみようp.1",
+              "labelJa": "やってみよう p.1",
               "labelEn": "Try the questions p.1",
               "url": "https://forms.gle/m461mT11dJvPiSLRA",
               "lang": "ja"
@@ -1604,8 +2409,15 @@
           "candoEn": "Can give a simple answer when asked about what you want to do in Japan.",
           "items": [
             {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.4",
+              "labelEn": "Listen to the conversation p.4",
+              "url": "https://www.youtube.com/watch?v=HIybI4OaCXA",
+              "lang": "ja"
+            },
+            {
               "kind": "form",
-              "labelJa": "やってみようp.4",
+              "labelJa": "やってみよう p.4",
               "labelEn": "Try the questions p.4",
               "url": "https://forms.gle/apaNbv5xE34utvch8",
               "lang": "ja"
@@ -1619,8 +2431,15 @@
           "candoEn": "Can write a simple post for social media, etc., about what you did on your day off.",
           "items": [
             {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.10",
+              "labelEn": "Listen to the conversation p.10",
+              "url": "https://www.youtube.com/watch?v=G6G6EPxu_pY",
+              "lang": "ja"
+            },
+            {
               "kind": "form",
-              "labelJa": "やってみようp.8",
+              "labelJa": "やってみよう p.8",
               "labelEn": "Try the questions p.8",
               "url": "https://forms.gle/Hy5Gm5aGCGKh6FCR7",
               "lang": "ja"
@@ -1634,8 +2453,15 @@
           "candoEn": "Can talk in simple terms about what you did on a trip and your impressions.",
           "items": [
             {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.10",
+              "labelEn": "Listen to the conversation p.10",
+              "url": "https://www.youtube.com/watch?v=7zGKZMsC-68",
+              "lang": "ja"
+            },
+            {
               "kind": "form",
-              "labelJa": "やってみようp.10",
+              "labelJa": "やってみよう p.10",
               "labelEn": "Try the questions p.10",
               "url": "https://forms.gle/2TQHVYxCRNfNp61u9",
               "lang": "ja"
