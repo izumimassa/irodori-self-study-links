@@ -1,0 +1,153 @@
+{
+  "schema": 1,
+  "updated": "2026-12-19",
+  "textbook": "Irodori (Japan Foundation)",
+  "lessons": {
+    "X01": {
+      "titleJa": "おはようございます",
+      "titleEn": "Good morning!",
+      "accent": "#b01220",
+      "sections": [
+        {
+          "pdf": "Googleフォーム",
+          "pdfEn": "Google Forms",
+          "candoJa": "",
+          "candoEn": "",
+          "items": [
+            {
+              "kind": "video",
+              "labelJa": "X00 教室の日本語",
+              "labelEn": "X00 教室の日本語",
+              "url": "https://youtu.be/dpp1gAUDKzw",
+              "lang": "ja"
+            }
+          ]
+        }
+      ],
+      "reviewVideo": {
+        "labelJa": "まとめ動画",
+        "labelEn": "Complete Practice",
+        "url": "https://www.youtube.com/watch?v=AxXRQLVX2gI"
+      }
+    },
+    "X03": {
+      "titleJa": "よろしくお願いします",
+      "titleEn": "Nice to meet you.",
+      "accent": "#10508c",
+      "sections": [
+        {
+          "pdf": "1. はじめまして",
+          "pdfEn": "Nice to meet you",
+          "candoJa": "名前や出身などを言って、簡単な自己紹介をすることができる",
+          "candoEn": "Can give a simple self-introduction, for example by saying your name and country / hometown.",
+          "items": [
+            {
+              "kind": "video",
+              "labelJa": "会話動画",
+              "labelEn": "Conversation video",
+              "url": "https://www.youtube.com/watch?v=H6u1mI88g7Q",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "フォーム p.1",
+              "labelEn": "Form p.1",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSexl477easwUjz2ePpEyGOMWWIlplQHFWNRAvwlayO5llZ4PA/viewform?usp=sharing&ouid=104760192527644305384",
+              "lang": "ja"
+            }
+          ]
+        },
+        {
+          "pdf": "2. 名札",
+          "pdfEn": "Name tag",
+          "candoJa": "名札などに、自分の国と名前を書くことができる",
+          "candoEn": "Can write your name and country on a name tag, etc.",
+          "items": [
+            {
+              "kind": "review",
+              "labelJa": "まとめ動画",
+              "labelEn": "Complete Practice",
+              "url": "https://youtu.be/a63qKI7kHC4",
+              "lang": "ja",
+              "start": 131,
+              "end": 169
+            }
+          ]
+        },
+        {
+          "pdf": "3. ご出身は？",
+          "pdfEn": "Where are you from?",
+          "candoJa": "はじめて会った人に、名前や出身などを質問したり、質問に答えたりすることができる。",
+          "candoEn": "Can ask and answer questions about your name and country / hometown, when meeting someone for the first time.",
+          "items": [
+            {
+              "kind": "video",
+              "labelJa": "会話動画",
+              "labelEn": "Conversation video",
+              "url": "https://www.youtube.com/watch?v=e64iepDpLUE",
+              "lang": "ja"
+            },
+            {
+              "kind": "script",
+              "labelJa": "スクリプト動画",
+              "labelEn": "Script video (Listen & Read Along)",
+              "url": "https://www.youtube.com/watch?v=Tp3JTapdL7I",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "フォーム p.5",
+              "labelEn": "Form p.5",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLScsY34BxnJyqehr29RMInapnpzAUp8-yYa3cEh796lHJQOwhQ/viewform?usp=sharing&ouid=104760192527644305384",
+              "lang": "ja"
+            },
+            {
+              "kind": "review",
+              "labelJa": "まとめ動画",
+              "labelEn": "Complete Practice",
+              "url": "https://youtu.be/a63qKI7kHC4",
+              "lang": "ja",
+              "start": 169,
+              "end": 328
+            }
+          ]
+        },
+        {
+          "pdf": "4. 申込書",
+          "pdfEn": "Application form",
+          "candoJa": "申込書に、氏名、国籍、生年月日などを書き込むことができる",
+          "candoEn": "Can write your full name, nationality, date of birth, etc. on an application form.",
+          "items": [
+            {
+              "kind": "form",
+              "labelJa": "フォーム p.10",
+              "labelEn": "Form p.10",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSf2ZNq3gpDIbOpAJU1JwwM1qZnz71DQheH00pcVPSrEJgeDnA/viewform?usp=sharing&ouid=104760192527644305384",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "フォーム p.11",
+              "labelEn": "Form p.11",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSe6rBt7FLNefr15it_IlDNvdrCLGTOeLDVbcbp-Xs8AfCpYHA/viewform?usp=sharing&ouid=104760192527644305384",
+              "lang": "ja"
+            },
+            {
+              "kind": "review",
+              "labelJa": "まとめ動画",
+              "labelEn": "Complete Practice",
+              "url": "https://youtu.be/a63qKI7kHC4",
+              "lang": "ja",
+              "start": 328
+            }
+          ]
+        }
+      ],
+      "reviewVideo": {
+        "labelJa": "まとめ動画",
+        "labelEn": "Complete Practice",
+        "url": "https://www.youtube.com/watch?v=a63qKI7kHC4"
+      }
+    }
+  }
+}
