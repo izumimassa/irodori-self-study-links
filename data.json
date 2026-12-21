@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-19",
+  "updated": "2026-12-21",
   "textbook": "Irodori (Japan Foundation)",
   "lessons": {
     "X01": {
@@ -297,6 +297,13 @@
               "labelEn": "Try the questions p.1 (romaji)",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLScNzjo-z4UnH1Tg5tcgFai5yNEpfRZ7Iu9E5nc_AarE_JOuJw/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "romaji"
+            },
+            {
+              "kind": "form",
+              "labelJa": "文法ノート1 p.2",
+              "labelEn": "Grammar Note 1 p.2",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLScwrDwTsxfCUQXr9s_me1G26gd6ckv4PJ1BZ2aSXcc3xbkWCA/viewform",
+              "lang": "ja"
             }
           ]
         },
@@ -352,6 +359,13 @@
               "lang": "ja",
               "start": 169,
               "end": 328
+            },
+            {
+              "kind": "form",
+              "labelJa": "文法ノート3 p.7",
+              "labelEn": "Grammar Note 3 p.7",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSeqRI2Bc_gbr5Ofs4wG2qiquYES4V2PylXOpfM3XCxLMMCRfg/viewform",
+              "lang": "ja"
             }
           ]
         },
@@ -437,6 +451,13 @@
               "labelEn": "Try the questions pp.2-3",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLScFkd5hegf_O7BmsgeoozKjBvHzKad1OkACMuXfn3-dcL-KSQ/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "文法ノート1 p.4",
+              "labelEn": "Grammar Note 1 p.4",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSeAzXH6wJSbg1LixgsTdOqQ_yHWJ8uXwdcmyqRwd-6ZkwssPw/viewform",
+              "lang": "ja"
             }
           ]
         },
@@ -480,6 +501,20 @@
               "labelEn": "Try the questions p.5",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSdT24MJ6zbIPZzLjTNcUEPRsdJa62aERZB-iiZ4bxAs2VAmrQ/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "文法ノート2 p.7",
+              "labelEn": "Grammar Note 2 p.7",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSc5aQLrUhK_EphLBu5qvVkNl7a5-q-9OpU4aWTIGGVSQXautg/viewform",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "文法ノート3 p.7",
+              "labelEn": "Grammar Note 3 p.7",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSfW0seTELwPXzysYqRjfOkecpYZwuS00BFVnD2oNCpt0UEtmg/viewform",
+              "lang": "ja"
             }
           ]
         },
@@ -502,6 +537,13 @@
               "labelEn": "Try the questions p.10",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSdYBsEI1YTExorYGZ1NM6Syi-nJ-2BCAjpb8kP0OdEQFr0OYg/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "文法ノート4 p.11",
+              "labelEn": "Grammar Note 4 p.11",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSd1XDUaKL01pAefOSjB7L_AL76ChwcZLlasDnTN6imi5SxUYA/viewform",
+              "lang": "ja"
             }
           ]
         },
@@ -510,7 +552,15 @@
           "pdfEn": "At the beach with my friends!",
           "candoJa": "友人のSNSの短い書き込みを読んで、写真を手がかりに、話題を理解することができる。",
           "candoEn": "Can read a short social media post by a friend and understand the topic with help from the photograph.",
-          "items": []
+          "items": [
+            {
+              "kind": "form",
+              "labelJa": "文法整理",
+              "labelEn": "Grammar Review",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSeW5m__ju7S-oGfGm9X_jYkXGWo2XahtytIblNgkknfg8gYpQ/viewform",
+              "lang": "ja"
+            }
+          ]
         }
       ],
       "reviewVideo": {
@@ -672,6 +722,13 @@
               "labelEn": "Try the questions p.13",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSc7TpDyzIL8l6gWrtYjZDeTYxI7rYQKVnkTkhuvdWy4T5mDpQ/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "文法ノート5 p.15",
+              "labelEn": "Grammar Note 5 p.15",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSd82DZyLUIDX4r9XVIE81rbdWJzhpL20DUDGgCLHoUP1TdTAA/viewform",
+              "lang": "ja"
             }
           ]
         },
@@ -702,9 +759,9 @@
           "items": [
             {
               "kind": "video",
-              "labelJa": "かいわを ききましょう p.1",
-              "labelEn": "Listen to the conversation p.1",
-              "url": "https://www.youtube.com/watch?v=cWBdayFvRic",
+              "labelJa": "ききましょう p.1",
+              "labelEn": "Listen and learn p.1",
+              "url": "https://youtu.be/DsU7x940kK0",
               "lang": "ja"
             },
             {
@@ -735,6 +792,13 @@
               "labelEn": "Try the questions p.3",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSeyyaaULogM8mjVMmdGsa1CyUhR7Kk_Wt3CDDJNTWuxyLpBPg/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.3(ローマ字)",
+              "labelEn": "Try the questions p.3 (Romaji)",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSdGl552U8LYThlcwpKx3C6GbZ0Jdrc82egWK55425p3wat7PA/viewform",
+              "lang": "romaji"
             }
           ]
         },
@@ -807,6 +871,13 @@
               "labelEn": "Try the questions p.10",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSfLR-7ldPeJsYz-P6YC15UoXKAKjIRkBe6BiERa1ocfR80qeg/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "文法ノート3 p.12",
+              "labelEn": "Grammar Note 3 p.12",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSdJ8FMgLDxfu9qgmQvsAy-KmSawcr3qm0EgSyB7N1yLsdgQDQ/viewform",
+              "lang": "ja"
             }
           ]
         },
@@ -869,6 +940,20 @@
               "labelEn": "Try the questions p.2",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLScn2L3ToubnPHb2d3P-0cHkOgB57aGuxzgoU2bhCrU9WEZR6g/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "文法ノート1 p.3",
+              "labelEn": "Grammar Note 1 p.3",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLScw70GNdBEV1SUlaymenaLrVcXq6EThK7OwF1KzVneUs4ky1A/viewform",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "文法ノート2 p.3",
+              "labelEn": "Grammar Note 2 p.3",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSe33wmd1NaWiczRhMT2xYQNi7jtbl-WHWDjCQS9MV4gYgABlg/viewform",
+              "lang": "ja"
             }
           ]
         },
@@ -911,6 +996,13 @@
               "labelJa": "やってみよう p.5",
               "labelEn": "Try the questions p.5",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSc7sRdWA7Zui_3RS_37pZfdjg5dgWgRMpW0-ZbclvLoHpozxg/viewform?usp=sharing&ouid=104760192527644305384",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "文法ノート3 p.6",
+              "labelEn": "Grammar Note 3 p.6",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSdJV5wSe8T8R4zOi2LOXHG5uqM_ppFvGh28q5lb517iLMopNw/viewform",
               "lang": "ja"
             }
           ]
@@ -977,6 +1069,13 @@
               "labelEn": "Try the questions pp.12-13",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSeCCRQlVZqcge8Jiy1nsNH8tqrqQsvEyTA94dYr0pyD6RvPZw/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "文法ノート5 p.14",
+              "labelEn": "Grammar Note 5 p.14",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSfIUUNnPZ1s9tAOkhL-FQke6CLLY9Og9QAfQwoOgQKyfCCaUw/viewform",
+              "lang": "ja"
             }
           ]
         },
@@ -991,6 +1090,13 @@
               "labelJa": "やってみよう p.16-17",
               "labelEn": "Try the questions p.16-17",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSdn5ayXL7AqOuNOiPWPQTo8S86NbZurNAV7FWfGQoGexYWYqA/viewform?usp=publish-editor",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "文法整理",
+              "labelEn": "Grammar Review",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSc1MdFQDu2hu4XLdDbvEG-06LVdAzWfT7rUJv3-RqWTGwGkig/viewform",
               "lang": "ja"
             }
           ]
@@ -1054,6 +1160,13 @@
               "labelEn": "Try the questions p.2",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSf7aqonH8pXQ--vPARqgs8I1nGzEosAPSr3a1ze32nuY3u2IA/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "文法ノート1 p.3",
+              "labelEn": "Grammar Note 1 p.3",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLScNeL9DO042I5XpVo3PH3-98JStGgROCKTbbVm4TGJpodaJ3Q/viewform",
+              "lang": "ja"
             }
           ]
         },
@@ -1075,6 +1188,20 @@
               "labelJa": "やってみよう p.4",
               "labelEn": "Try the questions p.4",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSfF5Enjy1AZB6jPZ2KKHonZuF9JbmCWrbyqX1zqa_W_mGc-nw/viewform?usp=sharing&ouid=104760192527644305384",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "文法ノート2 p.5",
+              "labelEn": "Grammar Note 2 p.5",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLScvfGiCT6ptJ4mXUVdykCpqZAtjpf_uJN_GHnrl6JdZVEItKg/viewform",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "文法ノート3 p.5",
+              "labelEn": "Grammar Note 3 p.5",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSdnJsXiM0N7KNBXf0Dj_D0eJZukamwhqRSsLnZqkT4ML-MQYQ/viewform",
               "lang": "ja"
             }
           ]
@@ -1119,6 +1246,20 @@
               "labelEn": "Try the questions pp.8-9",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSdtpwQlFEOvcF8dznKt8tL9Fy1-dkX3jcXgIw3esxbqZjO0qQ/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "文法ノート4 p.10",
+              "labelEn": "Grammar Note 4 p.10",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSdyJUdNv8haaKtrZI6-aJOoo0yPXw4SsYYUSK22bIylNHP-aA/viewform",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "文法ノート5 p.10",
+              "labelEn": "Grammar Note 5 p.10",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSfy_rZ_leRW8jqnxblP_8j1MuizEgSFv_7qVqWWcbwfFUDy2w/viewform",
+              "lang": "ja"
             }
           ]
         },
@@ -1127,7 +1268,15 @@
           "pdfEn": "Room signs",
           "candoJa": "部屋の入り口の表示を見て、何の部屋かがわかる",
           "candoEn": "Can look at a sign at the entrance to a room and understand what room it is.",
-          "items": []
+          "items": [
+            {
+              "kind": "form",
+              "labelJa": "文法整理",
+              "labelEn": "Grammar Review",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSfCxmx5rrZ4e_Bpxt7kGIdtPcfjQYrJ-xpLhVtJ7TiDRR484w/viewform",
+              "lang": "ja"
+            }
+          ]
         }
       ],
       "reviewVideo": {
@@ -1188,6 +1337,13 @@
               "labelEn": "Try the questions p.2",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSfQ2lgLZzk50Q6yoCv5G6Zg-Vwe4mNhBp6-5P7mP63g_tyslA/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "文法ノート1 p.3",
+              "labelEn": "Grammar Note 1 p.3",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSfGFIUVHOtLBdkFHk15tRUKpG4yDj3BKUC678RDSwNpalBIOg/viewform",
+              "lang": "ja"
             }
           ]
         },
@@ -1209,6 +1365,13 @@
               "labelJa": "やってみよう p.5",
               "labelEn": "Try the questions p.5",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLScLiFf3MRrNtkCAMOS8iSZJ5aUDf6PJdv9nvnwKKwpjtmYAYA/viewform?usp=sharing&ouid=104760192527644305384",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "文法ノート2 p.6",
+              "labelEn": "Grammar Note 2 p.6",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLScOTeRY7X6509zvq7aiFuSIaptXB7-A8CnSTSVBxhjTxbftqQ/viewform",
               "lang": "ja"
             }
           ]
@@ -1315,6 +1478,13 @@
               "labelJa": "やってみよう p.1",
               "labelEn": "Try the questions p.1",
               "url": "https://docs.google.com/forms/d/1lW1HE9AzzPbNu-nAidQ6ZPQbkKP52LMasAVB8LrP8sk/viewform",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "文法ノート1 p.2",
+              "labelEn": "Grammar Note 1 p.2",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLScERhwW-zlmSogrfNhFUmoMLt3zbTVvlH8fX38U_69Yt4qvcQ/viewform",
               "lang": "ja"
             }
           ]
@@ -1432,6 +1602,13 @@
               "labelEn": "Try the questions p.1",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSc4g4eAlndPe3qpGbMiOMawpJ1PAFQidJNnPBTS2ak6mCSrCA/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "文法ノート1 p.2",
+              "labelEn": "Grammar Note 1 p.2",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSemKrfBvp9YTrCDrbBUMjoihacDeARizlZp-idQLNXpsb7emQ/viewform",
+              "lang": "ja"
             }
           ]
         },
@@ -1453,6 +1630,20 @@
               "labelJa": "やってみよう pp.4-5",
               "labelEn": "Try the questions pp.4-5",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSfi-F9AHZ3xnjmd2vWm3P_i9A1UUhyEr3CsFFS1tbQ1LCV67g/viewform?usp=sharing&ouid=104760192527644305384",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "文法ノート2 p.6",
+              "labelEn": "Grammar Note 2 p.6",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSdOhRp5AjThIQjPLq9lh7WJdNp_i71-2Wq1dLi3CRd1GaNcKQ/viewform",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "文法ノート3 p.6",
+              "labelEn": "Grammar Note 3 p.6",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSfPkQRZfyp3TeAj9-nxpATvtEaWZ1vWlQsQIbdEeHaEH5Uu1g/viewform",
               "lang": "ja"
             }
           ]
@@ -1496,6 +1687,20 @@
               "labelJa": "やってみよう pp.10-11",
               "labelEn": "Try the questions pp.10-11",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLScLL6TtO5jz1oCdIlRNXeDpE6WdZax-WwJRaZVE7jodLU8zig/viewform?usp=sharing&ouid=104760192527644305384",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "文法ノート4 p.12",
+              "labelEn": "Grammar Note 4 p.12",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLScVEkex1sAMbpUVSqrxx12RiCDmzbD4fkiQkoBek4XeTEsJKw/viewform",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "文法ノート5 p.12",
+              "labelEn": "Grammar Note 5 p.12",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSdKYum69hoCtYe67gyQ0GkiKTsuDYVJq8PunpL2KHuQ9wc6VA/viewform",
               "lang": "ja"
             }
           ]
@@ -1598,6 +1803,13 @@
               "labelEn": "Try the questions p.5-6",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSdApRcoE3NPaeMcqP3CXe9Qj7TliOHOA2YL95Bg43UE7wxqdg/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "文法ノート1 p.7",
+              "labelEn": "Grammar Note 1 p.7",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSfwwRg0SyyZHvWhOFagJVHK-r4ju6wFW1LCIEG4PBqV9avqIA/viewform",
+              "lang": "ja"
             }
           ]
         },
@@ -1620,6 +1832,13 @@
               "labelEn": "Try the questions p.9",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSdNbx6jGHkRSEPA-swJ0TB25ZDlJnj32cTqJiQh5ItyZbRJwQ/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "文法ノート5 p.11",
+              "labelEn": "Grammar Note 5 p.11",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLScXQ9CEd2R-SSNr2IbJBz7NnYqx0zMm9uK-WDD_I1DrwqU3zw/viewform",
+              "lang": "ja"
             }
           ]
         },
@@ -1634,6 +1853,13 @@
               "labelJa": "やってみよう p.13",
               "labelEn": "Try the questions p.13",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLScJXyB-AIXh2G5F0k9ocgjFUeSXJWa3qYu_iu9jXHuHKb6dHw/viewform?usp=sharing&ouid=104760192527644305384",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "文法整理",
+              "labelEn": "Grammar Review",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSedQn-vLuAb2ir9jS-_cg8Ui4hZCrpUJm3DzwxgreYwdjYTZA/viewform",
               "lang": "ja"
             }
           ]
@@ -1707,6 +1933,13 @@
               "labelEn": "Try the questions p.5",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSd2Myz3o-cV36XbHBL-mjBSKrQ_jWDWtgzbjeoqPDrmRZRb5w/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "文法ノート2 p.6",
+              "labelEn": "Grammar Note 2 p.6",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSfm2Ia5uWRfSncr6bW8k1GeQlwKA0UefLboNjqmbXIbjTD-hQ/viewform",
+              "lang": "ja"
             }
           ]
         },
@@ -1778,6 +2011,13 @@
               "labelJa": "やってみよう pp.13-14",
               "labelEn": "Try the questions pp.13-14",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLScKDc34hrmLjc9X6JPspybwd_LGhnblo98vGioGUwIgSmr49Q/viewform?usp=sharing&ouid=104760192527644305384",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "文法ノート5 p.15",
+              "labelEn": "Grammar Note 5 p.15",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSdnezVjk9xVaiC1t3ttdnZY0qSTdDfdy2EWNywwofLCb_-uOw/viewform",
               "lang": "ja"
             }
           ]
@@ -1879,6 +2119,13 @@
               "labelJa": "やってみよう p.6",
               "labelEn": "Try the questions p.6",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLScUO-lin7vh16ZQr6lnX0j9hfMTvbu97892WXOqiW4M4Q2GtA/viewform?usp=sharing&ouid=104760192527644305384",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "文法ノート2 p.7",
+              "labelEn": "Grammar Note 2 p.7",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSfnUbv2eTvDy1OH6HlDt9J0dRp7NYore4Ynr6ua3vGG7qC5kQ/viewform",
               "lang": "ja"
             }
           ]
@@ -2292,6 +2539,13 @@
               "labelEn": "Try the questions pp.4-5",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSeCF3flxXEnQA34rwkUUyOSJLd4x8VLQJ9PDk8KBi5rCuxc9A/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "文法ノート2 p.7",
+              "labelEn": "Grammar Note 2 p.7",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSd1tghx036CAa2QWJeuNpTQnEzxxmkmOPehiNaebmpkQFTHkw/viewform",
+              "lang": "ja"
             }
           ]
         },
@@ -2329,7 +2583,15 @@
           "pdfEn": "I just got home",
           "candoJa": "いっしょに出かけた人に、あとから、感想を書いた簡単なメッセージを送ることができる。",
           "candoEn": "Can send someone a simple message with your impressions after you have gone somewhere together.",
-          "items": []
+          "items": [
+            {
+              "kind": "form",
+              "labelJa": "文法整理",
+              "labelEn": "Grammar Review",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSdddYONfqw5laZnX_LKWY2c6vGyem1lO3zlM1eMJEk4AjSayw/viewform",
+              "lang": "ja"
+            }
+          ]
         }
       ]
     },
@@ -2357,6 +2619,20 @@
               "labelEn": "Try the questions p.1",
               "url": "https://forms.gle/m461mT11dJvPiSLRA",
               "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "文法ノート1 p.2",
+              "labelEn": "Grammar Note 1 p.2",
+              "url": "https://forms.gle/y9Nao8FZpw9KrBjp6",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "文法ノート2 p.2",
+              "labelEn": "Grammar Note 2 p.2",
+              "url": "https://forms.gle/88JbjdnxbLF4wnoD6",
+              "lang": "ja"
             }
           ]
         },
@@ -2378,6 +2654,13 @@
               "labelJa": "やってみよう p.4",
               "labelEn": "Try the questions p.4",
               "url": "https://forms.gle/apaNbv5xE34utvch8",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "文法ノート4 p.6",
+              "labelEn": "Grammar Note 4 p.6",
+              "url": "https://forms.gle/5j9JuwYCVvfydeLv7",
               "lang": "ja"
             }
           ]
@@ -2416,8 +2699,1780 @@
               "labelEn": "Try the questions p.10",
               "url": "https://forms.gle/2TQHVYxCRNfNp61u9",
               "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "文法整理",
+              "labelEn": "Grammar Review",
+              "url": "https://forms.gle/axd32XiqBgtQ3b749",
+              "lang": "ja"
             }
           ]
+        }
+      ]
+    },
+    "Y01": {
+      "titleJa": "レストランで働いています",
+      "titleEn": "I work at a restaurant",
+      "accent": "#10508c",
+      "sections": [
+        {
+          "pdf": "1. お久しぶりです",
+          "pdfEn": "Long time no see",
+          "candoJa": "久しぶりに会った人とあいさつをすることができる。",
+          "candoEn": "Can exchange greetings with a person you are meeting for the first time in a long time.",
+          "items": [
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.1",
+              "labelEn": "Listen to the conversation p.1",
+              "url": "https://www.youtube.com/watch?v=r_qPcD8Rqb4",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.1",
+              "labelEn": "Try the questions p.1",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSeRepgp0IyLoK6JvaaC1niEoh42aD8IBQ8-kVja0FgD771dtg/viewform",
+              "lang": "ja"
+            }
+          ]
+        },
+        {
+          "pdf": "2. 日本に来てどのぐらいですか？",
+          "pdfEn": "How long have you been in Japan?",
+          "candoJa": "身近な人に聞かれたとき、自分の近況を簡単に話すことができる。",
+          "candoEn": "Can talk in simple terms about how you have been recently when asked by a close person.",
+          "items": [
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.4",
+              "labelEn": "Listen to the conversation p.4",
+              "url": "https://www.youtube.com/watch?v=86yUE6E30kc",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.4",
+              "labelEn": "Try the questions p.4",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSdHSnokYw620tEl01lfNN0smS0K8xs5HFKGQHrXHuv4hsylOw/viewform",
+              "lang": "ja"
+            }
+          ]
+        },
+        {
+          "pdf": "3. 日本では何をしていますか？",
+          "pdfEn": "What do you do in Japan?",
+          "candoJa": "日本でしている仕事について、簡単に話すことができる。",
+          "candoEn": "Can talk in simple terms about your work in Japan.",
+          "items": [
+            {
+              "kind": "video",
+              "labelJa": "ききましょう p.7",
+              "labelEn": "Listen p.7",
+              "url": "https://www.youtube.com/watch?v=dJhAFGtbkaE",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "きいて えらびましょう p.7",
+              "labelEn": "Listen and choose p.7",
+              "url": "https://www.youtube.com/watch?v=qU6ywBYjm9w",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.8",
+              "labelEn": "Listen to the conversation p.8",
+              "url": "https://www.youtube.com/watch?v=lqmPsBkIEek",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.7",
+              "labelEn": "Try the questions p.7",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLScWW62WzSJ81Mc5jMaQpJMLMi8_r1BSCea-Gj54MT60bQCdhg/viewform",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.8",
+              "labelEn": "Try the questions p.8",
+              "url": "https://docs.google.com/forms/d/1sRjV5OeqLeKFLuqaOaIZRHOjN2urKHHGTrr8yzOa1pA/viewform",
+              "lang": "ja"
+            }
+          ]
+        }
+      ]
+    },
+    "Y02": {
+      "titleJa": "ゲームをするのが好きです",
+      "titleEn": "I like playing video games",
+      "accent": "#10508c",
+      "sections": [
+        {
+          "pdf": "1. 趣味は料理をすることです",
+          "pdfEn": "My hobby is cooking",
+          "candoJa": "趣味や好きなことについて、簡単に話すことができる。",
+          "candoEn": "Can talk in simple terms about your hobbies and favorite things to do.",
+          "items": [
+            {
+              "kind": "video",
+              "labelJa": "ききましょう p.1",
+              "labelEn": "Listen p.1",
+              "url": "https://www.youtube.com/watch?v=NDURQRKFGkA",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "きいて えらびましょう p.1",
+              "labelEn": "Listen and choose p.1",
+              "url": "https://www.youtube.com/watch?v=zwjZqmApUak",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.2",
+              "labelEn": "Listen to the conversation p.2",
+              "url": "https://www.youtube.com/watch?v=xwEzyyPLMQg",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.1",
+              "labelEn": "Try the questions p.1",
+              "url": "https://docs.google.com/forms/d/1tgoTxba1ZniXlEwY48mTiLnBf6rntE6gX6s0ZOtLUWE/viewform",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.2",
+              "labelEn": "Try the questions p.2",
+              "url": "https://docs.google.com/forms/d/1UnhgSIx8MD9iFHKsmK20rC0Cvci1xhDESZ2iyV77DVo/viewform",
+              "lang": "ja"
+            }
+          ]
+        },
+        {
+          "pdf": "2. 休みの日は何をしますか？",
+          "pdfEn": "What do you do on your days off?",
+          "candoJa": "休みの日の過ごし方について、質問したり、質問に答えたりすることができる。",
+          "candoEn": "Can ask and answer questions about how you spend your days off.",
+          "items": [
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.4",
+              "labelEn": "Listen to the conversation p.4",
+              "url": "https://www.youtube.com/watch?v=7-qkL31Hny4",
+              "lang": "ja"
+            },
+            {
+              "kind": "script",
+              "labelJa": "スクリプト動画",
+              "labelEn": "Script video (Listen & Read Along)",
+              "url": "https://www.youtube.com/watch?v=jqIYAAoCSLs",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.4",
+              "labelEn": "Try the questions p.4",
+              "url": "https://docs.google.com/forms/d/17AAUe1yYIRDz1x695xg4VMgEgXB1ZK74g8H-uuVZcYA/viewform",
+              "lang": "ja"
+            }
+          ]
+        },
+        {
+          "pdf": "3. スタッフ紹介",
+          "pdfEn": "Staff introductions",
+          "candoJa": "店や施設などに貼られているスタッフ紹介を読んで、家族や趣味などについて理解することができる。",
+          "candoEn": "Can read staff descriptions posted in a store, facility, etc. and understand their families, hobbies, etc.",
+          "items": [
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.9",
+              "labelEn": "Try the questions p.9",
+              "url": "https://docs.google.com/forms/d/11y6YsdGCvWb8fZ4l0s7btlYt02pyfednlmL4Bdc-hLk/viewform",
+              "lang": "ja"
+            }
+          ]
+        },
+        {
+          "pdf": "4. 自己紹介",
+          "pdfEn": "Self-introduction",
+          "candoJa": "職場に掲示するスタッフ紹介用に、自分の趣味や休みの日にすることなどを簡単に書くことができる。",
+          "candoEn": "Can write in simple terms about your hobbies, your days off, etc. for staff descriptions posted at work.",
+          "items": []
+        }
+      ]
+    },
+    "Y03": {
+      "titleJa": "冬はとても寒くなります",
+      "titleEn": "It gets very cold in winter",
+      "accent": "#f0451d",
+      "sections": [
+        {
+          "pdf": "1. 春は桜の花が咲きます",
+          "pdfEn": "Cherry blossoms bloom in spring",
+          "candoJa": "日本の四季についての短い動画を見て、季節の特徴を理解することができる。",
+          "candoEn": "Can watch a short video about the four seasons in Japan and understand seasonal characteristics.",
+          "items": [
+            {
+              "kind": "video",
+              "labelJa": "ききましょう p.1",
+              "labelEn": "Listen p.1",
+              "url": "https://www.youtube.com/watch?v=mhtboQzyg3c",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "きいて えらびましょう p.1",
+              "labelEn": "Listen and choose p.1",
+              "url": "https://www.youtube.com/watch?v=zJXAVvmkgEc",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.1",
+              "labelEn": "Try the questions p.1",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSdVmq30x-p_jevxZ6FDI8_wQTlPI-_cAqRGS_73l-2i--nnJA/viewform",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.2",
+              "labelEn": "Try the questions p.2",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSdp3g9oTGAnN9gJIY9ryBUdTm0Soc73wyfj-RKg9cotTAAzcw/viewform",
+              "lang": "ja"
+            }
+          ]
+        },
+        {
+          "pdf": "2. どんな季節がありますか？",
+          "pdfEn": "What seasons do you have?",
+          "candoJa": "自分の国の季節の特徴について、簡単に話すことができる。",
+          "candoEn": "Can talk in simple terms about the seasonal characteristics of your own country.",
+          "items": [
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.4",
+              "labelEn": "Listen to the conversation p.4",
+              "url": "https://www.youtube.com/watch?v=m9j0eOyD1fo",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.4",
+              "labelEn": "Try the questions p.4",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSfrSwTLLDczE1oTf6QBlCV2BC8__yT9_7u4AZGYAZiTBC7nRw/viewform",
+              "lang": "ja"
+            }
+          ]
+        },
+        {
+          "pdf": "3. もみじの景色がきれいですから",
+          "pdfEn": "Because the autumn leaves are beautiful",
+          "candoJa": "自分が好きな季節とその理由について、簡単に話すことができる。",
+          "candoEn": "Can talk in simple terms about your favorite season and the reason.",
+          "items": [
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.6",
+              "labelEn": "Listen to the conversation p.6",
+              "url": "https://www.youtube.com/watch?v=YHNLMoHeCO4",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.6",
+              "labelEn": "Try the questions p.6",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSfqG53XEDLHRnrsFm0xfzU1vxRM2lbUTF_Gby6XqgQbr9OFNg/viewform",
+              "lang": "ja"
+            }
+          ]
+        }
+      ]
+    },
+    "Y04": {
+      "titleJa": "昨日はすごい雨でしたね",
+      "titleEn": "It rained heavily yesterday",
+      "accent": "#f0451d",
+      "sections": [
+        {
+          "pdf": "1. 朝から暑いですね",
+          "pdfEn": "It's hot from the morning, isn't it?",
+          "candoJa": "1©TheJapanFoundation天気の話題に触れながら、あいさつをすることができる。",
+          "candoEn": "1 ©The Japan Foundation Can exchange greetings while talking about the weather.",
+          "items": [
+            {
+              "kind": "video",
+              "labelJa": "ききましょう p.1",
+              "labelEn": "Listen p.1",
+              "url": "https://www.youtube.com/watch?v=fDms2CM6W80",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "きいて えらびましょう p.1",
+              "labelEn": "Listen and choose p.1",
+              "url": "https://www.youtube.com/watch?v=m3TKkN8XiO4",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.2",
+              "labelEn": "Listen to the conversation p.2",
+              "url": "https://www.youtube.com/watch?v=TrKNZ9LDv-E",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.1",
+              "labelEn": "Try the questions p.1",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSc5E3ZieXS_s6dtgQXb20tYUIPAj7iDmJffDIAbKA2-PbUfRQ/viewform",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.2",
+              "labelEn": "Try the questions p.2",
+              "url": "https://docs.google.com/forms/d/1OA7gn44pdbsnofOVRDS5lfXynk1gs7yRUTXz1C3Cvjw/viewform",
+              "lang": "ja"
+            }
+          ]
+        },
+        {
+          "pdf": "2. 明日は晴れるでしょう",
+          "pdfEn": "It will probably be sunny tomorrow",
+          "candoJa": "天気予報を聞いて、だいたいの内容を理解することができる。",
+          "candoEn": "Can listen to the weather forecast and mostly understand it.",
+          "items": [
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.5",
+              "labelEn": "Try the questions p.5",
+              "url": "https://docs.google.com/forms/d/1gu2-GaCb3ufvqXg-pBcLLvKzmsd3QTK16ACUMIzShMI/viewform",
+              "lang": "ja"
+            }
+          ]
+        },
+        {
+          "pdf": "3. 台風が来てます",
+          "pdfEn": "A typhoon is coming",
+          "candoJa": "天気を話題にしたSNSの短い書き込みを読んで、内容を理解することができる。",
+          "candoEn": "Can read and understand simple posts about the weather on social media.",
+          "items": [
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.7",
+              "labelEn": "Try the questions p.7",
+              "url": "https://docs.google.com/forms/d/1IZJ2PveGlyzlLiLULPoT9wclLONgX65dJ4RkN6Rmn5c/viewform",
+              "lang": "ja"
+            }
+          ]
+        }
+      ]
+    },
+    "Y05": {
+      "titleJa": "とてもにぎやかで便利です",
+      "titleEn": "It is very lively and convenient",
+      "accent": "#007c81",
+      "sections": [
+        {
+          "pdf": "1. この町はどうですか？",
+          "pdfEn": "How is this town?",
+          "candoJa": "住んでいる町の感想を簡単に話すことができる。",
+          "candoEn": "Can talk in simple terms about your impressions of your town.",
+          "items": [
+            {
+              "kind": "video",
+              "labelJa": "ききましょう p.1",
+              "labelEn": "Listen p.1",
+              "url": "https://www.youtube.com/watch?v=ziQJwvkYdbk",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "きいて えらびましょう p.1",
+              "labelEn": "Listen and choose p.1",
+              "url": "https://www.youtube.com/watch?v=dI4JS0AimE8",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.2",
+              "labelEn": "Listen to the conversation p.2",
+              "url": "https://www.youtube.com/watch?v=tzgDsxceWc0",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.1",
+              "labelEn": "Try the questions p.1",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSfFBPf3o-oL5Y_ba6bx61ih344NkYjOCOVPAypuasxOoxREyw/viewform",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.2",
+              "labelEn": "Try the questions p.2",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSeZKqtzXOADG7UDBL5IA5KdjeSMpq_93JyQIUpjtZed7HQWAQ/viewform",
+              "lang": "ja"
+            }
+          ]
+        },
+        {
+          "pdf": "2. 場所は不便だけどきれいですよ",
+          "pdfEn": "The location is inconvenient, but it's beautiful",
+          "candoJa": "町のおすすめの場所について質問して、その答えを理解することができる。",
+          "candoEn": "Can ask questions about recommended places around town and understand the answers.",
+          "items": [
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.5",
+              "labelEn": "Listen to the conversation p.5",
+              "url": "https://www.youtube.com/watch?v=8dC5aIpOsXM",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.5",
+              "labelEn": "Try the questions p.5",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSexX4XMSrZY_f2iTOulRKpf76T5sEK1OCryqZd-7M8KHsIUeA/viewform",
+              "lang": "ja"
+            }
+          ]
+        },
+        {
+          "pdf": "3. タウンマップ",
+          "pdfEn": "Town map",
+          "candoJa": "町の案内図を見て、名所やお店などについての情報を読み取ることができる。",
+          "candoEn": "Can look at a town map and get information about famous spots, stores, etc.",
+          "items": []
+        }
+      ]
+    },
+    "Y06": {
+      "titleJa": "郵便局はどう行ったらいいですか？",
+      "titleEn": "How do I get to the post office?",
+      "accent": "#007c81",
+      "sections": [
+        {
+          "pdf": "1. バス停はどこですか？",
+          "pdfEn": "Where is the bus stop?",
+          "candoJa": "ほかの人に道をたずねて、その答えを理解することができる。",
+          "candoEn": "Can ask and understand directions.",
+          "items": [
+            {
+              "kind": "video",
+              "labelJa": "ききましょう p.1",
+              "labelEn": "Listen p.1",
+              "url": "https://www.youtube.com/watch?v=w2e94druSwY",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "ききましょう p.2",
+              "labelEn": "Listen p.2",
+              "url": "https://www.youtube.com/watch?v=QD0lwp2hQJA",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "きいて えらびましょう p.1",
+              "labelEn": "Listen and choose p.1",
+              "url": "https://www.youtube.com/watch?v=8nX02kbD6hI",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "きいて えらびましょう p.2",
+              "labelEn": "Listen and choose p.2",
+              "url": "https://www.youtube.com/watch?v=KvFW7A_81EM",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.3",
+              "labelEn": "Listen to the conversation p.3",
+              "url": "https://www.youtube.com/watch?v=ChMTXVXoQlY",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.1",
+              "labelEn": "Try the questions p.1",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLScdf_P5r-alY-1Oios8Y4H1x4tDZMXl3ocaVRoHi2TlUPeGbA/viewform",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.2",
+              "labelEn": "Try the questions p.2",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSdSuJuHSKDmtMhebH92uypjlnu3h2IEISok9ATipds7Iq2_eA/viewform",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.3",
+              "labelEn": "Try the questions p.3",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSe4vdrsmPjkWseCT1NBmUfSHpZYkj8UxFAmJQgNE1niVUbQeg/viewform",
+              "lang": "ja"
+            }
+          ]
+        },
+        {
+          "pdf": "2. そちらに行きたいんですが…",
+          "pdfEn": "I'd like to go there...",
+          "candoJa": "電話で道をたずねて、その答えを理解することができる。",
+          "candoEn": "Can ask and understand directions on the phone.",
+          "items": [
+            {
+              "kind": "video",
+              "labelJa": "ききましょう p.5",
+              "labelEn": "Listen p.5",
+              "url": "https://www.youtube.com/watch?v=2zn45jSFKZs",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "きいて えらびましょう p.5",
+              "labelEn": "Listen and choose p.5",
+              "url": "https://www.youtube.com/watch?v=Uk0DJVon9hE",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.6",
+              "labelEn": "Listen to the conversation p.6",
+              "url": "https://www.youtube.com/watch?v=dv7nH8VLVz4",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.5",
+              "labelEn": "Try the questions p.5",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSexX4XMSrZY_f2iTOulRKpf76T5sEK1OCryqZd-7M8KHsIUeA/viewform",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.6",
+              "labelEn": "Try the questions p.6",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSfXV9Qz5LZrc1TtQk5SEK105o5meORInvDJ19kHvPSD3mVNxg/viewform",
+              "lang": "ja"
+            }
+          ]
+        },
+        {
+          "pdf": "3. この先に白くて大きな家があります",
+          "pdfEn": "There's a big white house ahead",
+          "candoJa": "車に乗せてもらったときなどに、目的地までの行き方を伝えることができる。",
+          "candoEn": "Can give directions to the destination by car when, for example, someone gives you a ride.",
+          "items": [
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.7",
+              "labelEn": "Listen to the conversation p.7",
+              "url": "https://www.youtube.com/watch?v=mH19lXTsbco",
+              "lang": "ja"
+            },
+            {
+              "kind": "script",
+              "labelJa": "スクリプト動画",
+              "labelEn": "Script video (Listen & Read Along)",
+              "url": "https://www.youtube.com/watch?v=ewfHxIPO6eo",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.7",
+              "labelEn": "Try the questions p.7",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSeCb4eoBB8buox42D_gN7AcE18i3vt8ZDmdUUYFdJA0xM2fFQ/viewform",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.8",
+              "labelEn": "Try the questions p.8",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSfXV9Qz5LZrc1TtQk5SEK105o5meORInvDJ19kHvPSD3mVNxg/viewform",
+              "lang": "ja"
+            }
+          ]
+        }
+      ]
+    },
+    "Y07": {
+      "titleJa": "道に迷ってちょっと遅れます",
+      "titleEn": "I am lost and will be a little late",
+      "accent": "#572f75",
+      "sections": [
+        {
+          "pdf": "1. 何時にどこですか？",
+          "pdfEn": "What time and where?",
+          "candoJa": "待ち合わせや集合の時間と場所を質問して、その答えを理解することができる。",
+          "candoEn": "Can ask and understand the time and place to meet.",
+          "items": [
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.1",
+              "labelEn": "Listen to the conversation p.1",
+              "url": "https://www.youtube.com/watch?v=SPYFoxepy_k",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.1",
+              "labelEn": "Try the questions p.1",
+              "url": "https://docs.google.com/forms/d/1l_r34y6-cPZw2S0jDEWJgqFbtzBR5hZmny0WISHSUUs/viewform",
+              "lang": "ja"
+            }
+          ]
+        },
+        {
+          "pdf": "2. 明日、何時にしますか？",
+          "pdfEn": "What time shall we meet tomorrow?",
+          "candoJa": "待ち合わせの時間と場所を相談して決めることができる。",
+          "candoEn": "Can talk about and decide the time and place to meet.",
+          "items": [
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.2",
+              "labelEn": "Try the questions p.2",
+              "url": "https://docs.google.com/forms/d/1jBtAkROrUfEodCkgoFOabDzxImsJwqNLqwbp8YDt_4s/viewform",
+              "lang": "ja"
+            }
+          ]
+        },
+        {
+          "pdf": "3. 電車が止まりました",
+          "pdfEn": "The train has stopped",
+          "candoJa": "待ち合わせの相手からの遅刻を知らせるメッセージを読んで、内容を理解することができる。",
+          "candoEn": "Can read and understand a message saying that the person you are meeting will be late.",
+          "items": [
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.6",
+              "labelEn": "Try the questions p.6",
+              "url": "https://docs.google.com/forms/d/1LBW52vlMybdh2NHcs8wg3u3GiWoDP8Dx5dKcNPPknFU/viewform",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.7",
+              "labelEn": "Try the questions p.7",
+              "url": "https://docs.google.com/forms/d/1vsl4-05RGGTJDLgf_hI1hdC1YTKf1Ifznq6pkfPhTDA/viewform",
+              "lang": "ja"
+            }
+          ]
+        },
+        {
+          "pdf": "4. 30分おくれます",
+          "pdfEn": "I'll be 30 minutes late",
+          "candoJa": "待ち合わせに遅れることを伝えるメッセージを書くことができる。",
+          "candoEn": "Can write a message saying that you will be late for the arranged time.",
+          "items": []
+        }
+      ]
+    },
+    "Y08": {
+      "titleJa": "野球、したことありますか？",
+      "titleEn": "Have you ever played baseball?",
+      "accent": "#572f75",
+      "sections": [
+        {
+          "pdf": "1. もう行きましたか？",
+          "pdfEn": "Have you been there yet?",
+          "candoJa": "2©TheJapanFoundation相手の経験や興味をたずねながら、食事や買い物、イベントなどに誘うことができる。",
+          "candoEn": "2 ©The Japan Foundation Can ask someone out to eat, go shopping, or go to an event while asking about their experience and interest.",
+          "items": [
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.1",
+              "labelEn": "Try the questions p.1",
+              "url": "https://docs.google.com/forms/d/1Qx3mJostCzdIkaPw-fvtVe1WlhitrmkRkhEmpkjvKsE/viewform",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.4",
+              "labelEn": "Try the questions p.4",
+              "url": "https://docs.google.com/forms/d/1GdRIGdmjQhl1TuzZD4Drx4YbX7Eq2Zofofs5LhBKnWs/viewform",
+              "lang": "ja"
+            }
+          ]
+        },
+        {
+          "pdf": "2. このあと、どうしますか？",
+          "pdfEn": "What shall we do after this?",
+          "candoJa": "いっしょに外出しているとき、次に何をするか、どこに行くか、話し合うことができる。",
+          "candoEn": "Can discuss what to do next and where to go while you are out with someone.",
+          "items": [
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.5",
+              "labelEn": "Listen to the conversation p.5",
+              "url": "https://www.youtube.com/watch?v=RCVV4KQndfc",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.5",
+              "labelEn": "Try the questions p.5",
+              "url": "https://docs.google.com/forms/d/1AwDXGKiZM2gXm7V9HAxxR2Olvn8m4Ko10ho0rz6EnZE/viewform",
+              "lang": "ja"
+            }
+          ]
+        },
+        {
+          "pdf": "3. パンダがかわいかったです",
+          "pdfEn": "The panda was cute",
+          "candoJa": "いっしょに参加したイベントの感想を、相手に伝えることができる。",
+          "candoEn": "Can give your impressions about the event to the person you went with.",
+          "items": [
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.9",
+              "labelEn": "Listen to the conversation p.9",
+              "url": "https://www.youtube.com/watch?v=Fn_80pwbyOw",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.9",
+              "labelEn": "Try the questions p.9",
+              "url": "https://docs.google.com/forms/d/1x6D2gGbomgoWW76i1ZTCM9Meyw4VktLa45lAa_t_RLQ/viewform",
+              "lang": "ja"
+            }
+          ]
+        }
+      ]
+    },
+    "Y09": {
+      "titleJa": "読み方を教えてもらえませんか？",
+      "titleEn": "Could you tell me how to read this?",
+      "accent": "#b0131d",
+      "sections": [
+        {
+          "pdf": "1. どこで日本語を勉強しましたか？",
+          "pdfEn": "Where did you study Japanese?",
+          "candoJa": "日本語の学習経験について、簡単に話すことができる。",
+          "candoEn": "Can talk in simple terms about your experience learning Japanese.",
+          "items": [
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.1",
+              "labelEn": "Listen to the conversation p.1",
+              "url": "https://www.youtube.com/watch?v=LzZwW79p0L4",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.1",
+              "labelEn": "Try the questions p.1",
+              "url": "https://docs.google.com/forms/d/1OD1SF3w62_3LG2ZoQPYOj6Fu-qAMq3rvDY_9Jfn2oU0/viewform",
+              "lang": "ja"
+            }
+          ]
+        },
+        {
+          "pdf": "2. 会話は得意です",
+          "pdfEn": "I'm good at conversation",
+          "candoJa": "日本語の勉強について、感想やコメントを言うことができる。",
+          "candoEn": "Can give your impressions and comments about learning Japanese.",
+          "items": [
+            {
+              "kind": "video",
+              "labelJa": "ききましょう p.4",
+              "labelEn": "Listen p.4",
+              "url": "https://www.youtube.com/watch?v=OJcrxdiXb9k",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "きいて えらびましょう p.4",
+              "labelEn": "Listen and choose p.4",
+              "url": "https://www.youtube.com/watch?v=EbuHU3W-DA4",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.5",
+              "labelEn": "Listen to the conversation p.5",
+              "url": "https://www.youtube.com/watch?v=l6NK9_Mj9is",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.5",
+              "labelEn": "Try the questions p.5",
+              "url": "https://docs.google.com/forms/d/1LOhmd9coQc9QsX8CZ4I7msSwnQEGXs59Evr1GwaoYSg/viewform",
+              "lang": "ja"
+            }
+          ]
+        },
+        {
+          "pdf": "3. 日本語をチェックしてもらえませんか？",
+          "pdfEn": "Could you check my Japanese?",
+          "candoJa": "日本語で困ったときなどに、ほかの人に手伝いを頼むことができる。",
+          "candoEn": "Can ask someone for help when, for example, you have a problem with Japanese.",
+          "items": [
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.8",
+              "labelEn": "Listen to the conversation p.8",
+              "url": "https://www.youtube.com/watch?v=AlBUfG7yzpc",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.8",
+              "labelEn": "Try the questions p.8",
+              "url": "https://docs.google.com/forms/d/1Nj1rkh6pjJ4MHLwsdZBUHM54d9gX74Vtpr3_3i6DAmM/viewform",
+              "lang": "ja"
+            }
+          ]
+        },
+        {
+          "pdf": "4. いい練習のし方がありますか？",
+          "pdfEn": "Is there a good way to practice?",
+          "candoJa": "日本語学習についてのネットの掲示板を読んで、おすすめの学習方法が理解できる。",
+          "candoEn": "Can read an online forum about learning Japanese and understand the recommended study methods.",
+          "items": []
+        }
+      ]
+    },
+    "Y10": {
+      "titleJa": "日本語教室に参加したいんですが…",
+      "titleEn": "I would like to join a Japanese class",
+      "accent": "#b0131d",
+      "sections": [
+        {
+          "pdf": "1. 教室案内",
+          "pdfEn": "Class information",
+          "candoJa": "公民館などの講座の案内を見て、場所や日時などの情報を読み取ることができる。",
+          "candoEn": "Can find and understand information such as the place, date, and time of lessons offered at a local community center, etc.",
+          "items": [
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.2",
+              "labelEn": "Try the questions p.2",
+              "url": "https://docs.google.com/forms/d/1FZVrhV2iF7LI2w0MajwRnVFIU72iu6xsiR45NIbvv3E/viewform",
+              "lang": "ja"
+            }
+          ]
+        },
+        {
+          "pdf": "2. 合気道をやってみたいんですが…",
+          "pdfEn": "I'd like to try aikido...",
+          "candoJa": "役所の窓口などで、興味のある講座について質問して、その答えを理解することができる。",
+          "candoEn": "Can ask questions about the lesson you are interested in at a local government office and understand the answers.",
+          "items": [
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.3",
+              "labelEn": "Listen to the conversation p.3",
+              "url": "https://www.youtube.com/watch?v=R1hBs-8oSVY",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.3",
+              "labelEn": "Try the questions p.3",
+              "url": "https://docs.google.com/forms/d/1FZVrhV2iF7LI2w0MajwRnVFIU72iu6xsiR45NIbvv3E/viewform",
+              "lang": "ja"
+            }
+          ]
+        },
+        {
+          "pdf": "3. 日本語のクラスはどうですか？",
+          "pdfEn": "How is your Japanese class?",
+          "candoJa": "地域の日本語教室について、友人に質問したり、質問に答えたりすることができる。",
+          "candoEn": "Can ask friends or answer questions about Japanese-language classes in the community.",
+          "items": [
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.5",
+              "labelEn": "Listen to the conversation p.5",
+              "url": "https://www.youtube.com/watch?v=XjWA-TR2RyA",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.5",
+              "labelEn": "Try the questions p.5",
+              "url": "https://docs.google.com/forms/d/1spq740Gfa-VfgrA1NONWC5EpDG0g-FqL7RleCCkrkz4/viewform",
+              "lang": "ja"
+            }
+          ]
+        },
+        {
+          "pdf": "4. 高校のとき、少し勉強しました",
+          "pdfEn": "I studied a little in high school",
+          "candoJa": "日本語教室に参加する前に、学習歴や学習希望などについての簡単なインタビューに答えることができる。",
+          "candoEn": "Can answer questions about your experience or your goals in learning Japanese, in order to participate in Japanese-language classes.",
+          "items": [
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.9",
+              "labelEn": "Listen to the conversation p.9",
+              "url": "https://www.youtube.com/watch?v=wzZmvv5LjO0",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.9",
+              "labelEn": "Try the questions p.9",
+              "url": "https://docs.google.com/forms/d/1t2BMQtjPZT-Tdc-7kq4GzWtwQq74FkahFRuqv6Hhfx8/viewform",
+              "lang": "ja"
+            }
+          ]
+        }
+      ]
+    },
+    "Y11": {
+      "titleJa": "肉と野菜は私が買って行きます",
+      "titleEn": "I will bring meat and vegetables",
+      "accent": "#388a27",
+      "sections": [
+        {
+          "pdf": "1. だれが何を持って行きますか？",
+          "pdfEn": "Who is bringing what?",
+          "candoJa": "3©TheJapanFoundationバーベキューなどをするとき、だれが何を準備するか話し合うことができる。",
+          "candoEn": "3 ©The Japan Foundation Can discuss who will bring which item when, for example, having a barbecue.",
+          "items": [
+            {
+              "kind": "video",
+              "labelJa": "ききましょう p.01",
+              "labelEn": "Listen p.01",
+              "url": "https://www.youtube.com/watch?v=RfuEp5knjfo",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "ききましょう p.1",
+              "labelEn": "Listen p.1",
+              "url": "https://www.youtube.com/watch?v=hjSCykp8DZU",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "きいて えらびましょう p.01",
+              "labelEn": "Listen and choose p.01",
+              "url": "https://www.youtube.com/watch?v=NoX3PkbMlMQ",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.2",
+              "labelEn": "Listen to the conversation p.2",
+              "url": "https://www.youtube.com/watch?v=4bKZIqkRQvA",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.1",
+              "labelEn": "Try the questions p.1",
+              "url": "https://docs.google.com/forms/d/1Z9FVmooVjfC7huyH8xLLq4pzZUJ7jFvjhjCT1KUTDXA/viewform",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.2",
+              "labelEn": "Try the questions p.2",
+              "url": "https://docs.google.com/forms/d/1JWjKVRNdi9JX92scmu6t-BXwCFB0zNxfuy9-2cZq4aY/viewform",
+              "lang": "ja"
+            }
+          ]
+        },
+        {
+          "pdf": "2. どっちがいいですか？",
+          "pdfEn": "Which is better?",
+          "candoJa": "ホームパーティーなどをするとき、何を買えばいいか話し合うことができる。",
+          "candoEn": "Can discuss what to buy when, for example, having a house party.",
+          "items": [
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.5",
+              "labelEn": "Listen to the conversation p.5",
+              "url": "https://www.youtube.com/watch?v=dsrOvXeqp7Y",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.5",
+              "labelEn": "Try the questions p.5",
+              "url": "https://docs.google.com/forms/d/1GQTYVkY4caqeSIVB-MujwlKUj_DQ50nISbD71unAo9Q/viewform",
+              "lang": "ja"
+            }
+          ]
+        },
+        {
+          "pdf": "3. この料理、卵を使ってますか？",
+          "pdfEn": "Does this dish use eggs?",
+          "candoJa": "店の人などに、食べ物の材料や消費期限について質問して、その答えを理解することができる。",
+          "candoEn": "Can ask store staff about the ingredients and expiration dates of food and understand the answers.",
+          "items": [
+            {
+              "kind": "video",
+              "labelJa": "ききましょう p.9",
+              "labelEn": "Listen p.9",
+              "url": "https://www.youtube.com/watch?v=dvgrMvvpHbQ",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "きいて えらびましょう p.9",
+              "labelEn": "Listen and choose p.9",
+              "url": "https://www.youtube.com/watch?v=umjhRkbmigc",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.10",
+              "labelEn": "Listen to the conversation p.10",
+              "url": "https://www.youtube.com/watch?v=q7T99qD-4lQ",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.10",
+              "labelEn": "Try the questions p.10",
+              "url": "https://docs.google.com/forms/d/1ST-LPrsMmXiVkay1m6ZC3mxmYE92pXSQeKnfFvXtLhM/viewform",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.9",
+              "labelEn": "Try the questions p.9",
+              "url": "https://docs.google.com/forms/d/137FClqNflbcKaJHlZOH6NDP71DskGCTRe3xTO42EBZA/viewform",
+              "lang": "ja"
+            }
+          ]
+        },
+        {
+          "pdf": "4. 食品表示",
+          "pdfEn": "Food labels",
+          "candoJa": "食品表示を見て、食べられないものが入っていないかを確認することができる。",
+          "candoEn": "Can read food labels to check if the food contains something you cannot eat.",
+          "items": [
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.13",
+              "labelEn": "Try the questions p.13",
+              "url": "https://docs.google.com/forms/d/1u7LeqcCjCxT52Mhe0_anUG26gUFJVAvMSPy_3IYCW8M/viewform",
+              "lang": "ja"
+            }
+          ]
+        }
+      ]
+    },
+    "Y12": {
+      "titleJa": "お弁当、おいしそうですね",
+      "titleEn": "Your bento looks delicious",
+      "accent": "#388a27",
+      "sections": [
+        {
+          "pdf": "1. 辛そうな料理ですね",
+          "pdfEn": "That dish looks spicy",
+          "candoJa": "食べ物を見て、見た目から感じた印象を言うことができる。",
+          "candoEn": "Can give your impressions about the appearance of food.",
+          "items": [
+            {
+              "kind": "video",
+              "labelJa": "ききましょう p.1",
+              "labelEn": "Listen p.1",
+              "url": "https://www.youtube.com/watch?v=akzcQwi3mwM",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "きいて えらびましょう p.1",
+              "labelEn": "Listen and choose p.1",
+              "url": "https://www.youtube.com/watch?v=dz9pS1KE6MI",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.2",
+              "labelEn": "Listen to the conversation p.2",
+              "url": "https://www.youtube.com/watch?v=Fz2NgTJ3g-4",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.1",
+              "labelEn": "Try the questions p.1",
+              "url": "https://docs.google.com/forms/d/1SGQptxWG1EWN5uS-vPbHO4d2mSRe4Wmb36Z07iRJdf8/viewform",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.2",
+              "labelEn": "Try the questions p.2",
+              "url": "https://docs.google.com/forms/d/1odsAdopySNFYlKH1n1_MTVcBHx_r8zQxLrHy4fiPMmU/viewform",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.4",
+              "labelEn": "Try the questions p.4",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSeTuBfWwODg9NMSiLrW13nFz16N3F_yTOIxGv5V0eAsrITAZQ/viewform",
+              "lang": "ja"
+            }
+          ]
+        },
+        {
+          "pdf": "2. 甘くておいしいですね",
+          "pdfEn": "It's sweet and delicious",
+          "candoJa": "食べ物をすすめられたとき、食べて感想を言うことができる。",
+          "candoEn": "Can comment about the recommended food after eating it.",
+          "items": [
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.5",
+              "labelEn": "Listen to the conversation p.5",
+              "url": "https://www.youtube.com/watch?v=EdQ0_RJSnpY",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.5",
+              "labelEn": "Try the questions p.5",
+              "url": "https://docs.google.com/forms/d/1qwbVPLIbzf05-m_ArJWKTL5eTjmINFtw2SwlbkFwC0A/viewform",
+              "lang": "ja"
+            }
+          ]
+        },
+        {
+          "pdf": "3. 卵の料理です",
+          "pdfEn": "It's an egg dish",
+          "candoJa": "料理について、味や材料などを質問したり、質問に答えたりすることができる。",
+          "candoEn": "Can ask or answer questions about the taste, ingredients, etc. of dishes.",
+          "items": [
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.8",
+              "labelEn": "Listen to the conversation p.8",
+              "url": "https://www.youtube.com/watch?v=bwA-aEZ5Fms",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.8",
+              "labelEn": "Try the questions p.8",
+              "url": "https://docs.google.com/forms/d/1-4tHUed0ubI5jg4Aklqb7R8xnd_QgBetorB4JPId7Wk/viewform",
+              "lang": "ja"
+            }
+          ]
+        },
+        {
+          "pdf": "4. カップ焼きそばの作り方",
+          "pdfEn": "How to make cup yakisoba",
+          "candoJa": "インスタント食品などの作り方の説明を読んで、手順を理解することができる。",
+          "candoEn": "Can read and understand cooking instructions for making instant food.",
+          "items": [
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.13",
+              "labelEn": "Try the questions p.13",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLScDDrxOkgSeZdhJr6vWvjSITt79NADymAixiG4-6DMtDoJ2Qg/viewform",
+              "lang": "ja"
+            }
+          ]
+        }
+      ]
+    },
+    "Y13": {
+      "titleJa": "あと10分ぐらいで終わりそうです",
+      "titleEn": "It looks like it will be finished in about ten minutes",
+      "accent": "#953f40",
+      "sections": [
+        {
+          "pdf": "1. パソコンが動かないんですが…",
+          "pdfEn": "My computer isn't working...",
+          "candoJa": "職場で困ったことがあったとき、上司などに状況を伝えることができる。",
+          "candoEn": "Can tell your supervisor what is going on when you have a problem at work.",
+          "items": [
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.1",
+              "labelEn": "Listen to the conversation p.1",
+              "url": "https://www.youtube.com/watch?v=Wzj16peAgsQ",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.1",
+              "labelEn": "Try the questions p.1",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSfQDHM9_8Cqiycgykf2_pi_WQtKVi5XB5y9Ih75GPaXr8ZRuA/viewform",
+              "lang": "ja"
+            }
+          ]
+        },
+        {
+          "pdf": "2. どのぐらいかかりそうですか？",
+          "pdfEn": "How long will it take?",
+          "candoJa": "仕事の作業状況を聞かれたとき、簡単に答えることができる。",
+          "candoEn": "Can briefly answer when asked about the status of work.",
+          "items": [
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.4",
+              "labelEn": "Listen to the conversation p.4",
+              "url": "https://www.youtube.com/watch?v=pQljcu8b8UI",
+              "lang": "ja"
+            }
+          ]
+        },
+        {
+          "pdf": "3. コピー機の使い方を教えてもらえませんか？",
+          "pdfEn": "Could you show me how to use the copy machine?",
+          "candoJa": "職場で、機械の使い方などについて質問して、その答えを理解することができる。",
+          "candoEn": "Can ask about and understand, for example, how to use a machine at work.",
+          "items": [
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.6",
+              "labelEn": "Listen to the conversation p.6",
+              "url": "https://www.youtube.com/watch?v=RrLab0kxbkE",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.6",
+              "labelEn": "Try the questions p.6",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSdM1ld-vIi9RWct8VmEOGm3Pfp-P7ORXkB6dwaWbv94YDdW5w/viewform",
+              "lang": "ja"
+            }
+          ]
+        },
+        {
+          "pdf": "4. 会議の準備は、どうしますか？",
+          "pdfEn": "What shall we do about preparing for the meeting?",
+          "candoJa": "職場で、仕事のやり方の説明や指示を聞いて、理解することができる。",
+          "candoEn": "Can listen to and understand explanations and instructions on tasks at work.",
+          "items": [
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.10",
+              "labelEn": "Listen to the conversation p.10",
+              "url": "https://www.youtube.com/watch?v=xZTBPhzx3tg",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.10",
+              "labelEn": "Try the questions p.10",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSdhxSqrpx_lOBSWdvmBMeqbuLLgnVhAo2TBWZ6YcE19GYYsFA/viewform",
+              "lang": "ja"
+            }
+          ]
+        },
+        {
+          "pdf": "5. お知らせのメール",
+          "pdfEn": "A notice by email",
+          "candoJa": "仕事上の簡単な連絡のメールを読んで、内容を理解することができる。",
+          "candoEn": "Can read and understand a simple email for work.",
+          "items": []
+        }
+      ]
+    },
+    "Y14": {
+      "titleJa": "休みを取ってもいいでしょうか？",
+      "titleEn": "May I take the day off?",
+      "accent": "#953f40",
+      "sections": [
+        {
+          "pdf": "1. 少し遅くなります",
+          "pdfEn": "I'll be a little late",
+          "candoJa": "4©TheJapanFoundation職場に、電話で休みや遅刻の連絡をすることができる。",
+          "candoEn": "4 ©The Japan Foundation Can call your workplace to say that you will be late or take the day off.",
+          "items": [
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.1",
+              "labelEn": "Listen to the conversation p.1",
+              "url": "https://www.youtube.com/watch?v=Pz5O4inmhTc",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.1",
+              "labelEn": "Try the questions p.1",
+              "url": "https://docs.google.com/forms/d/14Q2KazHB_pqyVQ1__BZnERB38sj7wtdUfNiqBVtqWps/viewform",
+              "lang": "ja"
+            }
+          ]
+        },
+        {
+          "pdf": "2. トイレに行って来てもいいですか？",
+          "pdfEn": "May I go to the toilet?",
+          "candoJa": "仕事の持ち場を離れるとき、周りの人に許可を求めることができる。",
+          "candoEn": "Can ask for permission from a co-worker when leaving the area for a moment.",
+          "items": [
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.5",
+              "labelEn": "Listen to the conversation p.5",
+              "url": "https://www.youtube.com/watch?v=P_BVS2hejyE",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.5",
+              "labelEn": "Try the questions p.5",
+              "url": "https://docs.google.com/forms/d/1OdvIaLjtcaO_MJgD7LZJqpgyhTI2tuqLzEdWF8zUkvI/viewform",
+              "lang": "ja"
+            }
+          ]
+        },
+        {
+          "pdf": "3. 明日の午後、早退してもいいでしょうか？",
+          "pdfEn": "May I leave early tomorrow afternoon?",
+          "candoJa": "職場で、休暇を取りたいときなどに、事前に許可を求めることができる。",
+          "candoEn": "Can ask for permission in advance when you want to take a day off from work.",
+          "items": [
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.8",
+              "labelEn": "Try the questions p.8",
+              "url": "https://docs.google.com/forms/d/1sf8DIb1vkeDAkNexaaEokLud4NeQ3SGC7MoJ6uvI6nc/viewform",
+              "lang": "ja"
+            }
+          ]
+        },
+        {
+          "pdf": "4. 休暇届を出してください",
+          "pdfEn": "Please submit a leave request form",
+          "candoJa": "休暇届などの書類の記入方法について質問して、その答えを理解することができる。",
+          "candoEn": "Can ask and understand how to fill out a form, such as a vacation request.",
+          "items": [
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.12",
+              "labelEn": "Listen to the conversation p.12",
+              "url": "https://www.youtube.com/watch?v=HlEG8QJO2b4",
+              "lang": "ja"
+            }
+          ]
+        }
+      ]
+    },
+    "Y15": {
+      "titleJa": "熱があってのどが痛いんです",
+      "titleEn": "I have a fever and a sore throat",
+      "accent": "#383381",
+      "sections": [
+        {
+          "pdf": "1. 今日はどうしましたか？",
+          "pdfEn": "What seems to be the problem today?",
+          "candoJa": "病院で、自分の症状を簡単に伝えることができる。",
+          "candoEn": "Can explain in simple terms your symptoms at the hospital.",
+          "items": [
+            {
+              "kind": "video",
+              "labelJa": "ききましょう p.1",
+              "labelEn": "Listen p.1",
+              "url": "https://www.youtube.com/watch?v=lbad43cBoOg",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "きいて えらびましょう p.2",
+              "labelEn": "Listen and choose p.2",
+              "url": "https://www.youtube.com/watch?v=UwhFYsw5M3M",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.2",
+              "labelEn": "Listen to the conversation p.2",
+              "url": "https://www.youtube.com/watch?v=F-HhkZsaJ5Y",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.1",
+              "labelEn": "Try the questions p.1",
+              "url": "https://docs.google.com/forms/d/1Te3Yj6MorrsKYdp3xPiO3IYewJ4iaFZX1dn7U0_z6NQ/viewform",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.2",
+              "labelEn": "Try the questions p.2",
+              "url": "https://docs.google.com/forms/d/118Yuc5YBTSMNs2eCkccjAhq3h_4HBCJ1bWyxfQdvoT4/viewform",
+              "lang": "ja"
+            }
+          ]
+        },
+        {
+          "pdf": "2. インフルエンザですね",
+          "pdfEn": "It's influenza",
+          "candoJa": "病院で、医者の指示を聞いて理解することができる。",
+          "candoEn": "Can listen to and understand the doctor at the hospital.",
+          "items": [
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.5",
+              "labelEn": "Listen to the conversation p.5",
+              "url": "https://www.youtube.com/watch?v=DBxtPSecsfk",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.5",
+              "labelEn": "Try the questions p.5",
+              "url": "https://docs.google.com/forms/d/10f-aVj1aqFiFXPVDtOuBIck-6Q2skmZlfmJW075ZLls/viewform",
+              "lang": "ja"
+            }
+          ]
+        },
+        {
+          "pdf": "3. 問診票",
+          "pdfEn": "Medical questionnaire",
+          "candoJa": "病院の受付で、問診票の必要な項目に記入することができる。",
+          "candoEn": "Can fill out the necessary information on a questionnaire form at the hospital reception desk.",
+          "items": []
+        },
+        {
+          "pdf": "4. 熱を下げるお薬です",
+          "pdfEn": "Medicine to bring your fever down",
+          "candoJa": "薬の説明を聞いて、用法や注意点を理解することができる。",
+          "candoEn": "Can listen to instructions about medicine and understand directions for use and precautions.",
+          "items": [
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.12",
+              "labelEn": "Listen to the conversation p.12",
+              "url": "https://www.youtube.com/watch?v=XqvS-tRluvQ",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.12",
+              "labelEn": "Try the questions p.12",
+              "url": "https://docs.google.com/forms/d/16_d6-h50dlCbF2S8zM2JiF48uMvXg7_7n3ykjXiir9E/viewform",
+              "lang": "ja"
+            }
+          ]
+        },
+        {
+          "pdf": "5. 薬の説明",
+          "pdfEn": "Medicine instructions",
+          "candoJa": "薬の説明を読んで、用法や用量を理解することができる。",
+          "candoEn": "Can read instructions about medicine and understand directions for use and dosage.",
+          "items": []
+        }
+      ]
+    },
+    "Y16": {
+      "titleJa": "食べすぎないようにしています",
+      "titleEn": "I try not to eat too much",
+      "accent": "#383381",
+      "sections": [
+        {
+          "pdf": "1. 具合が悪そうですね",
+          "pdfEn": "You don't look well",
+          "candoJa": "体調が悪いときの対処法をアドバイスしたり、アドバイスを聞いて理解したりすることができる。",
+          "candoEn": "Can give advice when someone is feeling unwell, or listen to and understand the advice.",
+          "items": [
+            {
+              "kind": "video",
+              "labelJa": "ききましょう p.1",
+              "labelEn": "Listen p.1",
+              "url": "https://www.youtube.com/watch?v=nyzFhrOq1j0",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "きいて えらびましょう p.1",
+              "labelEn": "Listen and choose p.1",
+              "url": "https://www.youtube.com/watch?v=K0DiPBvYj80",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.2",
+              "labelEn": "Listen to the conversation p.2",
+              "url": "https://www.youtube.com/watch?v=tFBlYJsHtWI",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.1",
+              "labelEn": "Try the questions p.1",
+              "url": "https://docs.google.com/forms/d/1Dng-fK2iKKJ7PcmBX6fUQ-rD3VuhArc2EyxwKmpHqAo/viewform",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.2",
+              "labelEn": "Try the questions p.2",
+              "url": "https://docs.google.com/forms/d/1CSO-FWeXLptFk9AauSlL5RTrf9bF0iEnbgIm7TVjqyk/viewform",
+              "lang": "ja"
+            }
+          ]
+        },
+        {
+          "pdf": "2. 夜は早く寝るようにしています",
+          "pdfEn": "I try to go to bed early at night",
+          "candoJa": "自分が健康のために気をつけていることを話すことができる。",
+          "candoEn": "Can talk about what you are mindful of to maintain your health.",
+          "items": [
+            {
+              "kind": "video",
+              "labelJa": "ききましょう p.6",
+              "labelEn": "Listen p.6",
+              "url": "https://www.youtube.com/watch?v=cnxwLam2LT0",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "きいて えらびましょう p.6",
+              "labelEn": "Listen and choose p.6",
+              "url": "https://www.youtube.com/watch?v=--oVq60A0Ko",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.7",
+              "labelEn": "Listen to the conversation p.7",
+              "url": "https://www.youtube.com/watch?v=QcXNTQ-5IF8",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.7",
+              "labelEn": "Try the questions p.7",
+              "url": "https://docs.google.com/forms/d/1U0K8iNX57cdOP9BnBHN_dg5uBrShZjiyk_i5fLwrMX0/viewform",
+              "lang": "ja"
+            }
+          ]
+        },
+        {
+          "pdf": "3. 食中毒が増えています",
+          "pdfEn": "Food poisoning is increasing",
+          "candoJa": "流行している病気のニュースを見て、病名や症状、予防法など、だいたいの内容を理解することができる。",
+          "candoEn": "Can look at news about an epidemic illness and more or less understand the contents, such as its name, symptoms, and prevention methods.",
+          "items": []
+        },
+        {
+          "pdf": "4. 病気予防のポスター",
+          "pdfEn": "Illness prevention poster",
+          "candoJa": "病院などで病気に関するポスターを見て、症状や予防法などを理解することができる。",
+          "candoEn": "Can look at a poster about an illness at a hospital and understand the symptoms, prevention methods, etc.",
+          "items": []
+        }
+      ]
+    },
+    "Y17": {
+      "titleJa": "兄がくれたお守りです",
+      "titleEn": "This is an amulet my older brother gave me",
+      "accent": "#ad1048",
+      "sections": [
+        {
+          "pdf": "1. ごめんください",
+          "pdfEn": "Hello, is anyone home?",
+          "candoJa": "5©TheJapanFoundationほかの人の家を訪問したとき、基本的なあいさつをすることができる。",
+          "candoEn": "5 ©The Japan Foundation Can exchange basic greetings when you visit someone’s house.",
+          "items": [
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.1",
+              "labelEn": "Listen to the conversation p.1",
+              "url": "https://www.youtube.com/watch?v=Li9mRxpN9bA",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.1",
+              "labelEn": "Try the questions p.1",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSdnqP2QuD3duCZ0BjR89L350XiBkQiQEy79ScVbIJrfQfBHlA/viewform",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.1（ローマ字）",
+              "labelEn": "Try the questions p.1 (romaji)",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSeU5IjZpCBOCgb8CDhiOmpSe_E_uCXnKpEkL7g3m4HzuiNTMQ/viewform",
+              "lang": "romaji"
+            }
+          ]
+        },
+        {
+          "pdf": "2. これ、お土産です",
+          "pdfEn": "This is a souvenir for you",
+          "candoJa": "お土産を渡すとき、それは何か、どんなものか、簡単に説明することができる。",
+          "candoEn": "Can give a simple explanation about a gift you give.",
+          "items": [
+            {
+              "kind": "video",
+              "labelJa": "ききましょう p.5",
+              "labelEn": "Listen p.5",
+              "url": "https://www.youtube.com/watch?v=SG8O4B7-7SU",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "きいて えらびましょう p.5",
+              "labelEn": "Listen and choose p.5",
+              "url": "https://www.youtube.com/watch?v=ItZMUqXyCKQ",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.6",
+              "labelEn": "Listen to the conversation p.6",
+              "url": "https://www.youtube.com/watch?v=CxDtYWK39Z4",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.5",
+              "labelEn": "Try the questions p.5",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSdyaOthNmkI3XAAza4-7142ihvuKQMjxJgXcnWdwAXS4d-59Q/viewform",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.6",
+              "labelEn": "Try the questions p.6",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSdNtMZAJVfvFU_CKxzQXRNYbXRn7gSo7ulRMschF_tRzGbKHQ/viewform",
+              "lang": "ja"
+            }
+          ]
+        },
+        {
+          "pdf": "3. 誕生日に、友だちにもらったんです",
+          "pdfEn": "I got it from a friend for my birthday",
+          "candoJa": "自分の持ち物について、どこで買ったか、だれにもらったかなどを話すことができる。",
+          "candoEn": "Can talk about your belongings, for example, where you bought it or who gave it to you.",
+          "items": [
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.9",
+              "labelEn": "Try the questions p.9",
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSfOn9eDvmHhtFlOgDNdN4RYleXEFUr0dmjIdeKXvyujgsJPJw/viewform",
+              "lang": "ja"
+            }
+          ]
+        },
+        {
+          "pdf": "4. お礼のメール",
+          "pdfEn": "A thank-you email",
+          "candoJa": "家に招待してくれた人など、お世話になった人に、簡単なお礼のメールを書くことができる。",
+          "candoEn": "Can write a simple email to thank someone who, for example, invited you to their house.",
+          "items": []
+        }
+      ]
+    },
+    "Y18": {
+      "titleJa": "何かプレゼントをあげませんか？",
+      "titleEn": "Why do we not give them a present?",
+      "accent": "#ad1048",
+      "sections": [
+        {
+          "pdf": "1. おめでとうございます",
+          "pdfEn": "Congratulations",
+          "candoJa": "誕生日や結婚などのお祝いを言うことができる。",
+          "candoEn": "Can say congratulations for a birthday, wedding, etc.",
+          "items": [
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.1",
+              "labelEn": "Listen to the conversation p.1",
+              "url": "https://www.youtube.com/watch?v=4a6QsKaKG4A",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.1",
+              "labelEn": "Try the questions p.1",
+              "url": "https://docs.google.com/forms/d/1srvoixz1qmVs3B2WnQP9T8M6wqXFC68tN82pLFO5x3w/viewform",
+              "lang": "ja"
+            }
+          ]
+        },
+        {
+          "pdf": "2. 送別会をしませんか？",
+          "pdfEn": "Shall we have a farewell party?",
+          "candoJa": "人への贈り物を選ぶとき、何にするか話し合うことができる。",
+          "candoEn": "Can discuss what to give when selecting a gift for someone.",
+          "items": [
+            {
+              "kind": "video",
+              "labelJa": "ききましょう p.5",
+              "labelEn": "Listen p.5",
+              "url": "https://www.youtube.com/watch?v=W_gNVgzrs1w",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "きいて えらびましょう p.5",
+              "labelEn": "Listen and choose p.5",
+              "url": "https://www.youtube.com/watch?v=zx8E-RHyzDo",
+              "lang": "ja"
+            },
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.6",
+              "labelEn": "Listen to the conversation p.6",
+              "url": "https://www.youtube.com/watch?v=1wI6TWfH95s",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.5",
+              "labelEn": "Try the questions p.5",
+              "url": "https://docs.google.com/forms/d/104SqXh13con8aViebGJA-gwWYblLG5PpiCXmdXjSoCU/viewform",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.6",
+              "labelEn": "Try the questions p.6",
+              "url": "https://docs.google.com/forms/d/18ytUYUjnZnZNc_x0loKzEMRVLHGFP6klNf7R5JNSIwY/viewform",
+              "lang": "ja"
+            }
+          ]
+        },
+        {
+          "pdf": "3. いろいろお世話になりました",
+          "pdfEn": "Thank you for everything",
+          "candoJa": "贈り物をもらったとき、お礼と感想を言うことができる。",
+          "candoEn": "Can thank someone and offer comments when someone gives you a gift.",
+          "items": [
+            {
+              "kind": "video",
+              "labelJa": "かいわを ききましょう p.10",
+              "labelEn": "Listen to the conversation p.10",
+              "url": "https://www.youtube.com/watch?v=G6G6EPxu_pY",
+              "lang": "ja"
+            },
+            {
+              "kind": "form",
+              "labelJa": "やってみよう p.10",
+              "labelEn": "Try the questions p.10",
+              "url": "https://docs.google.com/forms/d/1er8RStrGrsU4Luds4E7ftAHSALAveH0EmkHC9FfRFIc/viewform",
+              "lang": "ja"
+            }
+          ]
+        },
+        {
+          "pdf": "4. 誕生日の書き込み",
+          "pdfEn": "A birthday post",
+          "candoJa": "友人が自分の誕生日に投稿したSNSの書き込みを読んで、内容を理解することができる。",
+          "candoEn": "Can read and understand a post on social media that your friend wrote on their birthday.",
+          "items": []
+        },
+        {
+          "pdf": "5. お祝いのメッセージ",
+          "pdfEn": "A congratulatory message",
+          "candoJa": "カードや色紙に、お祝いや送別のメッセージを書くことができる。",
+          "candoEn": "Can write a message of congratulations or goodbye on a card.",
+          "items": []
         }
       ]
     }
