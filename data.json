@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "textbook": "Irodori (Japan Foundation)",
   "lessons": {
     "X01": {
@@ -304,6 +304,20 @@
               "labelEn": "Grammar Note 1 p.2",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLScwrDwTsxfCUQXr9s_me1G26gd6ckv4PJ1BZ2aSXcc3xbkWCA/viewform",
               "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❶ N です",
+              "labelEn": "Grammar Worksheet 1: N です",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=2",
+              "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❷ 【place 場所】から来ました。",
+              "labelEn": "Grammar Worksheet 2: 【place 場所】から来ました。",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=2",
+              "lang": "ja"
             }
           ]
         },
@@ -365,6 +379,34 @@
               "labelJa": "文法ノート3 p.7",
               "labelEn": "Grammar Note 3 p.7",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSeqRI2Bc_gbr5Ofs4wG2qiquYES4V2PylXOpfM3XCxLMMCRfg/viewform",
+              "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❸ N は？",
+              "labelEn": "Grammar Worksheet 3: N は？",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=3",
+              "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❹ S か？",
+              "labelEn": "Grammar Worksheet 4: S か？",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=3",
+              "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❺ N も",
+              "labelEn": "Grammar Worksheet 5: N も",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=4",
+              "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❻ N じゃないです",
+              "labelEn": "Grammar Worksheet 6: N じゃないです",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=4",
               "lang": "ja"
             }
           ]
@@ -458,6 +500,13 @@
               "labelEn": "Grammar Note 1 p.4",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSeAzXH6wJSbg1LixgsTdOqQ_yHWJ8uXwdcmyqRwd-6ZkwssPw/viewform",
               "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❶ N1 と N2",
+              "labelEn": "Grammar Worksheet 1: N1 と N2",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=5",
+              "lang": "ja"
             }
           ]
         },
@@ -515,6 +564,20 @@
               "labelEn": "Grammar Note 3 p.7",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSfW0seTELwPXzysYqRjfOkecpYZwuS00BFVnD2oNCpt0UEtmg/viewform",
               "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❷ 【interrogative expressions 疑問 表現 】 ですか？",
+              "labelEn": "Grammar Worksheet 2: 【interrogative expressions 疑問 表現 】 ですか？",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=5",
+              "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❸ 【place 場所】 に 住んでいます",
+              "labelEn": "Grammar Worksheet 3: 【place 場所】 に 住んでいます",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=6",
+              "lang": "ja"
             }
           ]
         },
@@ -543,6 +606,13 @@
               "labelJa": "文法ノート4 p.11",
               "labelEn": "Grammar Note 4 p.11",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSd1XDUaKL01pAefOSjB7L_AL76ChwcZLlasDnTN6imi5SxUYA/viewform",
+              "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❹ N1 の N2",
+              "labelEn": "Grammar Worksheet 4: N1 の N2",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=6",
               "lang": "ja"
             }
           ]
@@ -593,6 +663,13 @@
               "labelEn": "Try the questions p.1",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLScIVtXJT13dh5-cn_eajSAMcZrR6cDli6Lr7dhIxzjc_9HuFw/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❶ N が 好きです",
+              "labelEn": "Grammar Worksheet 1: N が 好きです",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=7",
+              "lang": "ja"
             }
           ]
         },
@@ -628,6 +705,13 @@
               "labelJa": "やってみよう p.5",
               "labelEn": "Try the questions p.5",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLScYisL4gJGS_wDz_UKmD1lEaJOxMYKV6MLJNEn3DojxlQ6qhQ/viewform?usp=sharing&ouid=104760192527644305384",
+              "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❷ N は ちょっと・・・",
+              "labelEn": "Grammar Worksheet 2: N は ちょっと・・・",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=8",
               "lang": "ja"
             }
           ]
@@ -671,6 +755,13 @@
               "labelJa": "やってみよう p.9",
               "labelEn": "Try the questions p.9",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSe1sK_OyBC0-ntPLywEm5m2y-h8i42fOLxXH2aaKARGznmcQA/viewform?usp=sharing&ouid=104760192527644305384",
+              "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❸ V-ますか？",
+              "labelEn": "Grammar Worksheet 3: V-ますか？",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=8",
               "lang": "ja"
             }
           ]
@@ -728,6 +819,27 @@
               "labelJa": "文法ノート5 p.15",
               "labelEn": "Grammar Note 5 p.15",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSd82DZyLUIDX4r9XVIE81rbdWJzhpL20DUDGgCLHoUP1TdTAA/viewform",
+              "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❹ N を V-ます",
+              "labelEn": "Grammar Worksheet 4: N を V-ます",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=9",
+              "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❺ （N は） V ません",
+              "labelEn": "Grammar Worksheet 5: （N は） V ません",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=9",
+              "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❻ いつも／よく V-ます",
+              "labelEn": "Grammar Worksheet 6: いつも／よく V-ます",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=10",
               "lang": "ja"
             }
           ]
@@ -799,6 +911,13 @@
               "labelEn": "Try the questions p.3 (Romaji)",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSdGl552U8LYThlcwpKx3C6GbZ0Jdrc82egWK55425p3wat7PA/viewform",
               "lang": "romaji"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❶ N、お願いします",
+              "labelEn": "Grammar Worksheet 1: N、お願いします",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=11",
+              "lang": "ja"
             }
           ]
         },
@@ -820,6 +939,13 @@
               "labelJa": "やってみよう p.6",
               "labelEn": "Try the questions p.6",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSfa2zCEbb5pM5zKZm2qgzXUw6YUKn_RUtgwMB_9GKFKsJjJgg/viewform?usp=sharing&ouid=104760192527644305384",
+              "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❷ N にします",
+              "labelEn": "Grammar Worksheet 2: N にします",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=12",
               "lang": "ja"
             }
           ]
@@ -877,6 +1003,20 @@
               "labelJa": "文法ノート3 p.12",
               "labelEn": "Grammar Note 3 p.12",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSdJ8FMgLDxfu9qgmQvsAy-KmSawcr3qm0EgSyB7N1yLsdgQDQ/viewform",
+              "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❸ N、【number 数】 お願いします",
+              "labelEn": "Grammar Worksheet 3: N、【number 数】 お願いします",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=12",
+              "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❹ N（は） ありますか？",
+              "labelEn": "Grammar Worksheet 4: N（は） ありますか？",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=13",
               "lang": "ja"
             }
           ]
@@ -954,6 +1094,20 @@
               "labelEn": "Grammar Note 2 p.3",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSe33wmd1NaWiczRhMT2xYQNi7jtbl-WHWDjCQS9MV4gYgABlg/viewform",
               "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❶ ここは 【place 場所】 です",
+              "labelEn": "Grammar Worksheet 1: ここは 【place 場所】 です",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=14",
+              "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❷ 【place 場所】 に N が あります",
+              "labelEn": "Grammar Worksheet 2: 【place 場所】 に N が あります",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=14",
+              "lang": "ja"
             }
           ]
         },
@@ -1004,6 +1158,13 @@
               "labelEn": "Grammar Note 3 p.6",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSdJV5wSe8T8R4zOi2LOXHG5uqM_ppFvGh28q5lb517iLMopNw/viewform",
               "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❸ （N は） ありません",
+              "labelEn": "Grammar Worksheet 3: （N は） ありません",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=15",
+              "lang": "ja"
             }
           ]
         },
@@ -1047,6 +1208,13 @@
               "labelEn": "Try the questions p.9",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSdtVP3zi4UakWhoWeo-gXDHVJR16iwMKC1gdAIbWfx1ckwIjQ/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❹ ナ A-です",
+              "labelEn": "Grammar Worksheet 4: ナ A-です",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=15",
+              "lang": "ja"
             }
           ]
         },
@@ -1075,6 +1243,13 @@
               "labelJa": "文法ノート5 p.14",
               "labelEn": "Grammar Note 5 p.14",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSfIUUNnPZ1s9tAOkhL-FQke6CLLY9Og9QAfQwoOgQKyfCCaUw/viewform",
+              "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❺ ナ A-じゃないです",
+              "labelEn": "Grammar Worksheet 5: ナ A-じゃないです",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=16",
               "lang": "ja"
             }
           ]
@@ -1167,6 +1342,13 @@
               "labelEn": "Grammar Note 1 p.3",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLScNeL9DO042I5XpVo3PH3-98JStGgROCKTbbVm4TGJpodaJ3Q/viewform",
               "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❶ 【place 場所】 で V-ます",
+              "labelEn": "Grammar Worksheet 1: 【place 場所】 で V-ます",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=17",
+              "lang": "ja"
             }
           ]
         },
@@ -1202,6 +1384,20 @@
               "labelJa": "文法ノート3 p.5",
               "labelEn": "Grammar Note 3 p.5",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSdnJsXiM0N7KNBXf0Dj_D0eJZukamwhqRSsLnZqkT4ML-MQYQ/viewform",
+              "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❷ 【person 人】 は 【place 場所】 に います",
+              "labelEn": "Grammar Worksheet 2: 【person 人】 は 【place 場所】 に います",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=17",
+              "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❸ （【person 人】 は） いません",
+              "labelEn": "Grammar Worksheet 3: （【person 人】 は） いません",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=17",
               "lang": "ja"
             }
           ]
@@ -1259,6 +1455,20 @@
               "labelJa": "文法ノート5 p.10",
               "labelEn": "Grammar Note 5 p.10",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSfy_rZ_leRW8jqnxblP_8j1MuizEgSFv_7qVqWWcbwfFUDy2w/viewform",
+              "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❹ 【something もの】 は 【ここ／そこ／あそこ】 に あります",
+              "labelEn": "Grammar Worksheet 4: 【something もの】 は 【ここ／そこ／あそこ】 に あります",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=18",
+              "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❺ N の 【location 位置】 に あります",
+              "labelEn": "Grammar Worksheet 5: N の 【location 位置】 に あります",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=19",
               "lang": "ja"
             }
           ]
@@ -1344,6 +1554,13 @@
               "labelEn": "Grammar Note 1 p.3",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSfGFIUVHOtLBdkFHk15tRUKpG4yDj3BKUC678RDSwNpalBIOg/viewform",
               "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❶ 【time 時間】 に V-ます",
+              "labelEn": "Grammar Worksheet 1: 【time 時間】 に V-ます",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=20",
+              "lang": "ja"
             }
           ]
         },
@@ -1372,6 +1589,13 @@
               "labelJa": "文法ノート2 p.6",
               "labelEn": "Grammar Note 2 p.6",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLScOTeRY7X6509zvq7aiFuSIaptXB7-A8CnSTSVBxhjTxbftqQ/viewform",
+              "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❷ 【time 時間】 から 【time 時間】 まで",
+              "labelEn": "Grammar Worksheet 2: 【time 時間】 から 【time 時間】 まで",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=21",
               "lang": "ja"
             }
           ]
@@ -1431,6 +1655,13 @@
               "labelEn": "Try the questions p.9",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLScQsDaOJYmGhXYSr4t9-kIDMDSZixQT8eftPoj3qrVX2coIJA/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❸ 【date and time 日時】 が いいです",
+              "labelEn": "Grammar Worksheet 3: 【date and time 日時】 が いいです",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=22",
+              "lang": "ja"
             }
           ]
         }
@@ -1486,6 +1717,13 @@
               "labelEn": "Grammar Note 1 p.2",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLScERhwW-zlmSogrfNhFUmoMLt3zbTVvlH8fX38U_69Yt4qvcQ/viewform",
               "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❶ V-てください",
+              "labelEn": "Grammar Worksheet 1: V-てください",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=23",
+              "lang": "ja"
             }
           ]
         },
@@ -1507,6 +1745,13 @@
               "labelJa": "やってみよう p.3",
               "labelEn": "Try the questions p.3",
               "url": "https://docs.google.com/forms/d/1jZWsZZFv3nAyZEGjkK9gfWLlWs66g1R9h4Dk0xzRros/viewform",
+              "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❷ N ですね",
+              "labelEn": "Grammar Worksheet 2: N ですね",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=24",
               "lang": "ja"
             }
           ]
@@ -1566,6 +1811,13 @@
               "labelEn": "Try the questions p.10",
               "url": "https://docs.google.com/forms/d/1SP2LccDEu6zuamqu53swHJMF4gT25i87uiVpegnc9kA/viewform",
               "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❸ N、貸してください",
+              "labelEn": "Grammar Worksheet 3: N、貸してください",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=25",
+              "lang": "ja"
             }
           ]
         },
@@ -1609,6 +1861,13 @@
               "labelEn": "Grammar Note 1 p.2",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSemKrfBvp9YTrCDrbBUMjoihacDeARizlZp-idQLNXpsb7emQ/viewform",
               "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❶ N は 何ですか？",
+              "labelEn": "Grammar Worksheet 1: N は 何ですか？",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=26",
+              "lang": "ja"
             }
           ]
         },
@@ -1644,6 +1903,20 @@
               "labelJa": "文法ノート3 p.6",
               "labelEn": "Grammar Note 3 p.6",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSfPkQRZfyp3TeAj9-nxpATvtEaWZ1vWlQsQIbdEeHaEH5Uu1g/viewform",
+              "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❷ どんな N",
+              "labelEn": "Grammar Worksheet 2: どんな N",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=27",
+              "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❸ あまり ナ A-じゃないです／イ A-くないです",
+              "labelEn": "Grammar Worksheet 3: あまり ナ A-じゃないです／イ A-くないです",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=27",
               "lang": "ja"
             }
           ]
@@ -1701,6 +1974,20 @@
               "labelJa": "文法ノート5 p.12",
               "labelEn": "Grammar Note 5 p.12",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSdKYum69hoCtYe67gyQ0GkiKTsuDYVJq8PunpL2KHuQ9wc6VA/viewform",
+              "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❹ いつも／たいてい／よく／ときどき V-ます",
+              "labelEn": "Grammar Worksheet 4: いつも／たいてい／よく／ときどき V-ます",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=28",
+              "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❺ 【person 人】 と 【place 場所】 で V-ます",
+              "labelEn": "Grammar Worksheet 5: 【person 人】 と 【place 場所】 で V-ます",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=29",
               "lang": "ja"
             }
           ]
@@ -1810,6 +2097,20 @@
               "labelEn": "Grammar Note 1 p.7",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSfwwRg0SyyZHvWhOFagJVHK-r4ju6wFW1LCIEG4PBqV9avqIA/viewform",
               "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❶ 【date and time 日時】 に 【place 場所】 で 【event イベント】 が あります",
+              "labelEn": "Grammar Worksheet 1: 【date and time 日時】 に 【place 場所】 で 【event イベント】 が あります",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=30",
+              "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❷ N に 行きます",
+              "labelEn": "Grammar Worksheet 2: N に 行きます",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=31",
+              "lang": "ja"
             }
           ]
         },
@@ -1838,6 +2139,27 @@
               "labelJa": "文法ノート5 p.11",
               "labelEn": "Grammar Note 5 p.11",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLScXQ9CEd2R-SSNr2IbJBz7NnYqx0zMm9uK-WDD_I1DrwqU3zw/viewform",
+              "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❸ V-ませんか？",
+              "labelEn": "Grammar Worksheet 3: V-ませんか？",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=31",
+              "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❹ V-ましょう",
+              "labelEn": "Grammar Worksheet 4: V-ましょう",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=31",
+              "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❺ V-に 行きます",
+              "labelEn": "Grammar Worksheet 5: V-に 行きます",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=32",
               "lang": "ja"
             }
           ]
@@ -1911,6 +2233,13 @@
               "labelEn": "Try the questions p.2",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSfjw7W-k344gY7aAaS1DD3gTWY1o-SIZrZOnVpJ8loxwFvhVA/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❶ 【vehicle 乗り物】 は 【place 場所】 に 行きますか？",
+              "labelEn": "Grammar Worksheet 1: 【vehicle 乗り物】 は 【place 場所】 に 行きますか？",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=33",
+              "lang": "ja"
             }
           ]
         },
@@ -1939,6 +2268,13 @@
               "labelJa": "文法ノート2 p.6",
               "labelEn": "Grammar Note 2 p.6",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSfm2Ia5uWRfSncr6bW8k1GeQlwKA0UefLboNjqmbXIbjTD-hQ/viewform",
+              "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❷ ここは 【place 場所】 ですか？",
+              "labelEn": "Grammar Worksheet 2: ここは 【place 場所】 ですか？",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=34",
               "lang": "ja"
             }
           ]
@@ -1990,6 +2326,20 @@
               "labelEn": "Try the questions p.9記述式",
               "url": "https://docs.google.com/forms/d/1ec6c-sdNIoKPpsquxb6cVtVrxv5ZNiv0itG70pExxJw/viewform",
               "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❸ 【vehicle 乗り物】 で 来ます",
+              "labelEn": "Grammar Worksheet 3: 【vehicle 乗り物】 で 来ます",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=35",
+              "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❹ 【time/period 時間／期間】 かかります",
+              "labelEn": "Grammar Worksheet 4: 【time/period 時間／期間】 かかります",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=36",
+              "lang": "ja"
             }
           ]
         },
@@ -2018,6 +2368,13 @@
               "labelJa": "文法ノート5 p.15",
               "labelEn": "Grammar Note 5 p.15",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSdnezVjk9xVaiC1t3ttdnZY0qSTdDfdy2EWNywwofLCb_-uOw/viewform",
+              "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❺ 【place 場所】 で 【vehicle 乗り物】 に 乗ります",
+              "labelEn": "Grammar Worksheet 5: 【place 場所】 で 【vehicle 乗り物】 に 乗ります",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=37",
               "lang": "ja"
             }
           ]
@@ -2062,6 +2419,13 @@
               "labelJa": "やってみよう pp.1-2",
               "labelEn": "Try the questions pp.1-2",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSdkq15QY1kyHw8CK_kQL_QMhRc01_H6K3qssU2Vw-FgOg5pcQ/viewform?usp=sharing&ouid=104760192527644305384",
+              "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❶ 【ｐｌａｃｅ 場所】 に N は ありますか？",
+              "labelEn": "Grammar Worksheet 1: 【ｐｌａｃｅ 場所】 に N は ありますか？",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=38",
               "lang": "ja"
             }
           ]
@@ -2127,6 +2491,13 @@
               "labelEn": "Grammar Note 2 p.7",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSfnUbv2eTvDy1OH6HlDt9J0dRp7NYore4Ynr6ua3vGG7qC5kQ/viewform",
               "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❷ N の 【location 位置】 に います",
+              "labelEn": "Grammar Worksheet 2: N の 【location 位置】 に います",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=39",
+              "lang": "ja"
             }
           ]
         },
@@ -2162,6 +2533,13 @@
               "labelJa": "やってみよう p.10",
               "labelEn": "Try the questions p.10",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSfH7cZWn7HcO-2CsDNAG0zUStXhD0O4R0xnMpBOuGgVTDDRhg/viewform?usp=sharing&ouid=104760192527644305384",
+              "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❸ ナ A-な N ですね",
+              "labelEn": "Grammar Worksheet 3: ナ A-な N ですね",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=40",
               "lang": "ja"
             }
           ]
@@ -2234,6 +2612,13 @@
               "labelJa": "やってみよう p.2",
               "labelEn": "Try the questions p.2",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSd_bFK12G8N6KqG4UV16Z3cJy1WoqKYwhWsV7A81EwMBze3Cw/viewform?usp=sharing&ouid=104760192527644305384",
+              "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❶ N が ほしいんですが",
+              "labelEn": "Grammar Worksheet 1: N が ほしいんですが",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=41",
               "lang": "ja"
             }
           ]
@@ -2329,6 +2714,13 @@
               "labelEn": "Try the questions pp.11-12",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSfvJWEYsjMZF1lkO6IEQRtWHb_70o4_IWqZetI6LHigMP8Yqw/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❷ ナ A-ですね",
+              "labelEn": "Grammar Worksheet 2: ナ A-ですね",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=42",
+              "lang": "ja"
             }
           ]
         },
@@ -2422,6 +2814,20 @@
               "labelEn": "Try the questions pp.4-5",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSci7zxYaVf5PGN4K2L5w5Ng73_3YWmlsSHxeLKHeHqhDLQjNA/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❶ 【これ／それ／あれ】 （は） いくらですか？",
+              "labelEn": "Grammar Worksheet 1: 【これ／それ／あれ】 （は） いくらですか？",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=43",
+              "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❷ 【この／その／あの】 N",
+              "labelEn": "Grammar Worksheet 2: 【この／その／あの】 N",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=44",
+              "lang": "ja"
             }
           ]
         },
@@ -2443,6 +2849,13 @@
               "labelJa": "やってみよう pp.8-9",
               "labelEn": "Try the questions pp.8-9",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSdibt9qZNELsqMCAtnW3Ihf_TrHcmSE8OARt4K5BpaKLbH-uQ/viewform?usp=sharing&ouid=104760192527644305384",
+              "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❸ 【amount 数量 】 ずつ",
+              "labelEn": "Grammar Worksheet 3: 【amount 数量 】 ずつ",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=45",
               "lang": "ja"
             }
           ]
@@ -2517,6 +2930,13 @@
               "labelEn": "Try the questions p.3",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSe_nctRjSaiCi9rw09xJEAbNyihZV13kM8OES7zZjmNzwYo5w/viewform?usp=sharing&ouid=104760192527644305384",
               "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❶ V-ました",
+              "labelEn": "Grammar Worksheet 1: V-ました",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=46",
+              "lang": "ja"
             }
           ]
         },
@@ -2546,6 +2966,20 @@
               "labelEn": "Grammar Note 2 p.7",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSd1tghx036CAa2QWJeuNpTQnEzxxmkmOPehiNaebmpkQFTHkw/viewform",
               "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❷ 【何も／どこにも】 V-ませんでした",
+              "labelEn": "Grammar Worksheet 2: 【何も／どこにも】 V-ませんでした",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=46",
+              "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❸ ナ A-でした",
+              "labelEn": "Grammar Worksheet 3: ナ A-でした",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=47",
+              "lang": "ja"
             }
           ]
         },
@@ -2567,6 +3001,20 @@
               "labelJa": "やってみよう pp.9-10",
               "labelEn": "Try the questions pp.9-10",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSeX3E0zSjUO3QOGSnVWTSL4DGEhx1C6V7-8LULS3Fnl1qTbHg/viewform?usp=sharing&ouid=104760192527644305384",
+              "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❹ N でした",
+              "labelEn": "Grammar Worksheet 4: N でした",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=48",
+              "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❺ N じゃなかったです",
+              "labelEn": "Grammar Worksheet 5: N じゃなかったです",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=49",
               "lang": "ja"
             }
           ]
@@ -2633,6 +3081,20 @@
               "labelEn": "Grammar Note 2 p.2",
               "url": "https://forms.gle/88JbjdnxbLF4wnoD6",
               "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❶ V-たいです",
+              "labelEn": "Grammar Worksheet 1: V-たいです",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=50",
+              "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❷ どこか V-ます",
+              "labelEn": "Grammar Worksheet 2: どこか V-ます",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=50",
+              "lang": "ja"
             }
           ]
         },
@@ -2661,6 +3123,20 @@
               "labelJa": "文法ノート4 p.6",
               "labelEn": "Grammar Note 4 p.6",
               "url": "https://forms.gle/5j9JuwYCVvfydeLv7",
+              "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❸ S1。 あと、S2",
+              "labelEn": "Grammar Worksheet 3: S1。 あと、S2",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=51",
+              "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❹ 【place 場所】 へ 行きます",
+              "labelEn": "Grammar Worksheet 4: 【place 場所】 へ 行きます",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=51",
               "lang": "ja"
             }
           ]
@@ -2705,6 +3181,13 @@
               "labelJa": "文法整理",
               "labelEn": "Grammar Review",
               "url": "https://forms.gle/axd32XiqBgtQ3b749",
+              "lang": "ja"
+            },
+            {
+              "kind": "grammar",
+              "labelJa": "文法ワークシート❺ S1。それから、S2。",
+              "labelEn": "Grammar Worksheet 5: S1。それから、S2。",
+              "url": "https://www.irodori.jpf.go.jp/assets/data/resources/Grammar_Worksheets_X.pdf#page=52",
               "lang": "ja"
             }
           ]
